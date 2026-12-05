@@ -266,13 +266,6 @@
         "trade_value":55.3
     },
     {
-        "player_id":"00-0038752",
-        "player_name":"J.Bobo",
-        "position":"WR",
-        "team":"SEA",
-        "trade_value":55.2
-    },
-    {
         "player_id":"00-0037487",
         "player_name":"D.Thompkins",
         "position":"WR",
@@ -284,6 +277,13 @@
         "player_name":"A.Ogletree",
         "position":"TE",
         "team":"IND",
+        "trade_value":55.2
+    },
+    {
+        "player_id":"00-0038752",
+        "player_name":"J.Bobo",
+        "position":"WR",
+        "team":"SEA",
         "trade_value":55.2
     },
     {
@@ -308,17 +308,17 @@
         "trade_value":54.7
     },
     {
-        "player_id":"00-0038583",
-        "player_name":"D.Thompson-Robinson",
-        "position":"QB",
-        "team":"CLE",
-        "trade_value":54.6
-    },
-    {
         "player_id":"00-0039920",
         "player_name":"M.Corley",
         "position":"WR",
         "team":"NYJ",
+        "trade_value":54.6
+    },
+    {
+        "player_id":"00-0038583",
+        "player_name":"D.Thompson-Robinson",
+        "position":"QB",
+        "team":"CLE",
         "trade_value":54.6
     },
     {
@@ -364,13 +364,6 @@
         "trade_value":54.0
     },
     {
-        "player_id":"00-0033869",
-        "player_name":"M.Trubisky",
-        "position":"QB",
-        "team":"BUF",
-        "trade_value":53.9
-    },
-    {
         "player_id":"00-0036887",
         "player_name":"L.Farrell",
         "position":"TE",
@@ -378,17 +371,24 @@
         "trade_value":53.9
     },
     {
-        "player_id":"00-0038396",
-        "player_name":"E.Gray",
-        "position":"RB",
-        "team":"NYG",
-        "trade_value":53.8
+        "player_id":"00-0033869",
+        "player_name":"M.Trubisky",
+        "position":"QB",
+        "team":"BUF",
+        "trade_value":53.9
     },
     {
         "player_id":"00-0039325",
         "player_name":"C.Steele",
         "position":"RB",
         "team":"KC",
+        "trade_value":53.8
+    },
+    {
+        "player_id":"00-0038396",
+        "player_name":"E.Gray",
+        "position":"RB",
+        "team":"NYG",
         "trade_value":53.8
     },
     {
@@ -406,17 +406,17 @@
         "trade_value":53.6
     },
     {
-        "player_id":"00-0038597",
-        "player_name":"C.Brown",
-        "position":"RB",
-        "team":"CIN",
-        "trade_value":53.5
-    },
-    {
         "player_id":"00-0039737",
         "player_name":"T.Reiman",
         "position":"TE",
         "team":"ARI",
+        "trade_value":53.5
+    },
+    {
+        "player_id":"00-0038597",
+        "player_name":"C.Brown",
+        "position":"RB",
+        "team":"CIN",
         "trade_value":53.5
     },
     {
@@ -455,17 +455,17 @@
         "trade_value":52.8
     },
     {
-        "player_id":"00-0034407",
-        "player_name":"R.McCloud",
-        "position":"WR",
-        "team":"ATL",
-        "trade_value":52.7
-    },
-    {
         "player_id":"00-0037300",
         "player_name":"M.Woods",
         "position":"WR",
         "team":"CLE",
+        "trade_value":52.7
+    },
+    {
+        "player_id":"00-0034407",
+        "player_name":"R.McCloud",
+        "position":"WR",
+        "team":"ATL",
         "trade_value":52.7
     },
     {
@@ -490,6 +490,13 @@
         "trade_value":52.2
     },
     {
+        "player_id":"00-0037654",
+        "player_name":"T.Fisk",
+        "position":"TE",
+        "team":"LAC",
+        "trade_value":52.1
+    },
+    {
         "player_id":"00-0033119",
         "player_name":"J.Brissett",
         "position":"QB",
@@ -501,13 +508,6 @@
         "player_name":"T.Sermon",
         "position":"RB",
         "team":"IND",
-        "trade_value":52.1
-    },
-    {
-        "player_id":"00-0037654",
-        "player_name":"T.Fisk",
-        "position":"TE",
-        "team":"LAC",
         "trade_value":52.1
     },
     {
@@ -553,13 +553,6 @@
         "trade_value":51.3
     },
     {
-        "player_id":"00-0035289",
-        "player_name":"G.Minshew",
-        "position":"QB",
-        "team":"LV",
-        "trade_value":51.3
-    },
-    {
         "player_id":"00-0036754",
         "player_name":"B.Wright",
         "position":"TE",
@@ -567,17 +560,24 @@
         "trade_value":51.3
     },
     {
-        "player_id":"00-0038821",
-        "player_name":"R.Jarrett",
-        "position":"WR",
-        "team":"TB",
-        "trade_value":51.2
+        "player_id":"00-0035289",
+        "player_name":"G.Minshew",
+        "position":"QB",
+        "team":"LV",
+        "trade_value":51.3
     },
     {
         "player_id":"00-0036182",
         "player_name":"N.Westbrook-Ikhine",
         "position":"WR",
         "team":"TEN",
+        "trade_value":51.2
+    },
+    {
+        "player_id":"00-0038821",
+        "player_name":"R.Jarrett",
+        "position":"WR",
+        "team":"TB",
         "trade_value":51.2
     },
     {
@@ -595,10 +595,10 @@
         "trade_value":50.9
     },
     {
-        "player_id":"00-0036945",
-        "player_name":"J.Fields",
-        "position":"QB",
-        "team":"PIT",
+        "player_id":"00-0033357",
+        "player_name":"T.Hill",
+        "position":"TE",
+        "team":"NO",
         "trade_value":50.8
     },
     {
@@ -609,11 +609,18 @@
         "trade_value":50.8
     },
     {
-        "player_id":"00-0033357",
-        "player_name":"T.Hill",
-        "position":"TE",
-        "team":"NO",
+        "player_id":"00-0036945",
+        "player_name":"J.Fields",
+        "position":"QB",
+        "team":"PIT",
         "trade_value":50.8
+    },
+    {
+        "player_id":"00-0038933",
+        "player_name":"D.Kincaid",
+        "position":"TE",
+        "team":"BUF",
+        "trade_value":50.4
     },
     {
         "player_id":"00-0037012",
@@ -630,13 +637,6 @@
         "trade_value":50.4
     },
     {
-        "player_id":"00-0038933",
-        "player_name":"D.Kincaid",
-        "position":"TE",
-        "team":"BUF",
-        "trade_value":50.4
-    },
-    {
         "player_id":"00-0036945",
         "player_name":"J.Fields",
         "position":"QB",
@@ -644,17 +644,17 @@
         "trade_value":50.2
     },
     {
-        "player_id":"00-0035685",
-        "player_name":"D.Montgomery",
-        "position":"RB",
-        "team":"DET",
-        "trade_value":50.0
-    },
-    {
         "player_id":"00-0038824",
         "player_name":"R.Miller",
         "position":"WR",
         "team":"TB",
+        "trade_value":50.0
+    },
+    {
+        "player_id":"00-0035685",
+        "player_name":"D.Montgomery",
+        "position":"RB",
+        "team":"DET",
         "trade_value":50.0
     },
     {
@@ -679,17 +679,17 @@
         "trade_value":49.9
     },
     {
-        "player_id":"00-0039139",
-        "player_name":"J.Gibbs",
-        "position":"RB",
-        "team":"DET",
-        "trade_value":49.8
-    },
-    {
         "player_id":"00-0038102",
         "player_name":"K.Pickett",
         "position":"QB",
         "team":"PHI",
+        "trade_value":49.8
+    },
+    {
+        "player_id":"00-0039139",
+        "player_name":"J.Gibbs",
+        "position":"RB",
+        "team":"DET",
         "trade_value":49.8
     },
     {
@@ -714,17 +714,17 @@
         "trade_value":49.4
     },
     {
-        "player_id":"00-0034981",
-        "player_name":"F.Moreau",
-        "position":"TE",
-        "team":"NO",
-        "trade_value":49.3
-    },
-    {
         "player_id":"00-0038102",
         "player_name":"K.Pickett",
         "position":"QB",
         "team":"PHI",
+        "trade_value":49.3
+    },
+    {
+        "player_id":"00-0034981",
+        "player_name":"F.Moreau",
+        "position":"TE",
+        "team":"NO",
         "trade_value":49.3
     },
     {
@@ -756,17 +756,17 @@
         "trade_value":48.6
     },
     {
-        "player_id":"00-0036970",
-        "player_name":"K.Pitts",
-        "position":"TE",
-        "team":"ATL",
-        "trade_value":48.5
-    },
-    {
         "player_id":"00-0037240",
         "player_name":"J.Williams",
         "position":"WR",
         "team":"DET",
+        "trade_value":48.5
+    },
+    {
+        "player_id":"00-0036970",
+        "player_name":"K.Pitts",
+        "position":"TE",
+        "team":"ATL",
         "trade_value":48.5
     },
     {
@@ -791,17 +791,17 @@
         "trade_value":48.3
     },
     {
-        "player_id":"00-0039912",
-        "player_name":"B.Sinnott",
-        "position":"TE",
-        "team":"WAS",
-        "trade_value":48.2
-    },
-    {
         "player_id":"00-0039356",
         "player_name":"J.Sanders",
         "position":"TE",
         "team":"CAR",
+        "trade_value":48.2
+    },
+    {
+        "player_id":"00-0039912",
+        "player_name":"B.Sinnott",
+        "position":"TE",
+        "team":"WAS",
         "trade_value":48.2
     },
     {
@@ -812,17 +812,17 @@
         "trade_value":48.2
     },
     {
-        "player_id":"00-0033375",
-        "player_name":"T.Patrick",
-        "position":"WR",
-        "team":"DET",
-        "trade_value":48.1
-    },
-    {
         "player_id":"00-0030035",
         "player_name":"A.Thielen",
         "position":"WR",
         "team":"CAR",
+        "trade_value":48.1
+    },
+    {
+        "player_id":"00-0033375",
+        "player_name":"T.Patrick",
+        "position":"WR",
+        "team":"DET",
         "trade_value":48.1
     },
     {
@@ -833,13 +833,6 @@
         "trade_value":48.0
     },
     {
-        "player_id":"00-0035567",
-        "player_name":"C.Reynolds",
-        "position":"RB",
-        "team":"DET",
-        "trade_value":47.9
-    },
-    {
         "player_id":"00-0039901",
         "player_name":"K.Coleman",
         "position":"WR",
@@ -847,11 +840,11 @@
         "trade_value":47.9
     },
     {
-        "player_id":"00-0038128",
-        "player_name":"M.Willis",
-        "position":"QB",
-        "team":"GB",
-        "trade_value":47.8
+        "player_id":"00-0035567",
+        "player_name":"C.Reynolds",
+        "position":"RB",
+        "team":"DET",
+        "trade_value":47.9
     },
     {
         "player_id":"00-0039359",
@@ -861,11 +854,11 @@
         "trade_value":47.8
     },
     {
-        "player_id":"00-0031484",
-        "player_name":"C.Manhertz",
-        "position":"TE",
-        "team":"NYG",
-        "trade_value":47.7
+        "player_id":"00-0038128",
+        "player_name":"M.Willis",
+        "position":"QB",
+        "team":"GB",
+        "trade_value":47.8
     },
     {
         "player_id":"00-0035631",
@@ -875,11 +868,11 @@
         "trade_value":47.7
     },
     {
-        "player_id":"00-0032464",
-        "player_name":"K.Raymond",
-        "position":"WR",
-        "team":"DET",
-        "trade_value":47.6
+        "player_id":"00-0031484",
+        "player_name":"C.Manhertz",
+        "position":"TE",
+        "team":"NYG",
+        "trade_value":47.7
     },
     {
         "player_id":"00-0031428",
@@ -893,6 +886,13 @@
         "player_name":"J.Brooks",
         "position":"WR",
         "team":"DAL",
+        "trade_value":47.6
+    },
+    {
+        "player_id":"00-0032464",
+        "player_name":"K.Raymond",
+        "position":"WR",
+        "team":"DET",
         "trade_value":47.6
     },
     {
@@ -910,17 +910,17 @@
         "trade_value":47.5
     },
     {
-        "player_id":"00-0036630",
-        "player_name":"T.Wallace",
-        "position":"WR",
-        "team":"BAL",
-        "trade_value":47.4
-    },
-    {
         "player_id":"00-0037746",
         "player_name":"B.Robinson",
         "position":"RB",
         "team":"WAS",
+        "trade_value":47.4
+    },
+    {
+        "player_id":"00-0036630",
+        "player_name":"T.Wallace",
+        "position":"WR",
+        "team":"BAL",
         "trade_value":47.4
     },
     {
@@ -936,6 +936,13 @@
         "position":"QB",
         "team":"TB",
         "trade_value":47.3
+    },
+    {
+        "player_id":"00-0036590",
+        "player_name":"Q.Morris",
+        "position":"TE",
+        "team":"BUF",
+        "trade_value":47.2
     },
     {
         "player_id":"00-0039650",
@@ -959,27 +966,6 @@
         "trade_value":47.2
     },
     {
-        "player_id":"00-0036590",
-        "player_name":"Q.Morris",
-        "position":"TE",
-        "team":"BUF",
-        "trade_value":47.2
-    },
-    {
-        "player_id":"00-0034054",
-        "player_name":"R.Cracraft",
-        "position":"WR",
-        "team":"MIA",
-        "trade_value":47.1
-    },
-    {
-        "player_id":"00-0034972",
-        "player_name":"A.Mattison",
-        "position":"RB",
-        "team":"LV",
-        "trade_value":47.1
-    },
-    {
         "player_id":"00-0036410",
         "player_name":"T.Higgins",
         "position":"WR",
@@ -994,10 +980,24 @@
         "trade_value":47.1
     },
     {
+        "player_id":"00-0034972",
+        "player_name":"A.Mattison",
+        "position":"RB",
+        "team":"LV",
+        "trade_value":47.1
+    },
+    {
         "player_id":"00-0039530",
         "player_name":"B.Spann-Ford",
         "position":"TE",
         "team":"DAL",
+        "trade_value":47.1
+    },
+    {
+        "player_id":"00-0034054",
+        "player_name":"R.Cracraft",
+        "position":"WR",
+        "team":"MIA",
         "trade_value":47.1
     },
     {
@@ -1008,13 +1008,6 @@
         "trade_value":47.0
     },
     {
-        "player_id":"00-0038129",
-        "player_name":"C.Otton",
-        "position":"TE",
-        "team":"TB",
-        "trade_value":46.9
-    },
-    {
         "player_id":"00-0036862",
         "player_name":"B.Skowronek",
         "position":"WR",
@@ -1022,10 +1015,31 @@
         "trade_value":46.9
     },
     {
+        "player_id":"00-0038129",
+        "player_name":"C.Otton",
+        "position":"TE",
+        "team":"TB",
+        "trade_value":46.9
+    },
+    {
         "player_id":"00-0037086",
         "player_name":"G.Calcaterra",
         "position":"TE",
         "team":"PHI",
+        "trade_value":46.8
+    },
+    {
+        "player_id":"00-0036331",
+        "player_name":"D.Duvernay",
+        "position":"WR",
+        "team":"JAX",
+        "trade_value":46.8
+    },
+    {
+        "player_id":"00-0033699",
+        "player_name":"A.Ekeler",
+        "position":"RB",
+        "team":"WAS",
         "trade_value":46.8
     },
     {
@@ -1040,20 +1054,6 @@
         "player_name":"K.Yeboah",
         "position":"TE",
         "team":"NYJ",
-        "trade_value":46.8
-    },
-    {
-        "player_id":"00-0033699",
-        "player_name":"A.Ekeler",
-        "position":"RB",
-        "team":"WAS",
-        "trade_value":46.8
-    },
-    {
-        "player_id":"00-0036331",
-        "player_name":"D.Duvernay",
-        "position":"WR",
-        "team":"JAX",
         "trade_value":46.8
     },
     {
@@ -1092,13 +1092,6 @@
         "trade_value":46.4
     },
     {
-        "player_id":"00-0035261",
-        "player_name":"T.Pollard",
-        "position":"RB",
-        "team":"TEN",
-        "trade_value":46.4
-    },
-    {
         "player_id":"00-0038618",
         "player_name":"X.Hutchinson",
         "position":"WR",
@@ -1106,17 +1099,24 @@
         "trade_value":46.4
     },
     {
-        "player_id":"00-0038551",
-        "player_name":"K.Miller",
+        "player_id":"00-0035261",
+        "player_name":"T.Pollard",
         "position":"RB",
-        "team":"NO",
-        "trade_value":46.3
+        "team":"TEN",
+        "trade_value":46.4
     },
     {
         "player_id":"00-0038606",
         "player_name":"P.Washington",
         "position":"WR",
         "team":"JAX",
+        "trade_value":46.3
+    },
+    {
+        "player_id":"00-0038551",
+        "player_name":"K.Miller",
+        "position":"RB",
+        "team":"NO",
         "trade_value":46.3
     },
     {
@@ -1162,6 +1162,13 @@
         "trade_value":46.1
     },
     {
+        "player_id":"00-0038465",
+        "player_name":"M.Heath",
+        "position":"WR",
+        "team":"GB",
+        "trade_value":46.0
+    },
+    {
         "player_id":"00-0038996",
         "player_name":"T.Kraft",
         "position":"TE",
@@ -1176,17 +1183,24 @@
         "trade_value":46.0
     },
     {
-        "player_id":"00-0038465",
-        "player_name":"M.Heath",
+        "player_id":"00-0034860",
+        "player_name":"D.Pettis",
         "position":"WR",
-        "team":"GB",
-        "trade_value":46.0
+        "team":"NO",
+        "trade_value":45.9
     },
     {
-        "player_id":"00-0038997",
-        "player_name":"J.Downs",
-        "position":"WR",
-        "team":"IND",
+        "player_id":"00-0037539",
+        "player_name":"L.Krull",
+        "position":"TE",
+        "team":"DEN",
+        "trade_value":45.9
+    },
+    {
+        "player_id":"00-0037475",
+        "player_name":"S.Smartt",
+        "position":"TE",
+        "team":"LAC",
         "trade_value":45.9
     },
     {
@@ -1204,25 +1218,18 @@
         "trade_value":45.9
     },
     {
-        "player_id":"00-0037539",
-        "player_name":"L.Krull",
-        "position":"TE",
-        "team":"DEN",
-        "trade_value":45.9
-    },
-    {
-        "player_id":"00-0034860",
-        "player_name":"D.Pettis",
+        "player_id":"00-0038997",
+        "player_name":"J.Downs",
         "position":"WR",
-        "team":"NO",
+        "team":"IND",
         "trade_value":45.9
     },
     {
-        "player_id":"00-0037475",
-        "player_name":"S.Smartt",
-        "position":"TE",
-        "team":"LAC",
-        "trade_value":45.9
+        "player_id":"00-0037085",
+        "player_name":"T.Badie",
+        "position":"RB",
+        "team":"DEN",
+        "trade_value":45.8
     },
     {
         "player_id":"00-0031763",
@@ -1246,27 +1253,6 @@
         "trade_value":45.8
     },
     {
-        "player_id":"00-0037085",
-        "player_name":"T.Badie",
-        "position":"RB",
-        "team":"DEN",
-        "trade_value":45.8
-    },
-    {
-        "player_id":"00-0037664",
-        "player_name":"A.Pierce",
-        "position":"WR",
-        "team":"IND",
-        "trade_value":45.7
-    },
-    {
-        "player_id":"00-0034418",
-        "player_name":"C.Wilson",
-        "position":"WR",
-        "team":"NO",
-        "trade_value":45.7
-    },
-    {
         "player_id":"00-0035644",
         "player_name":"N.Fant",
         "position":"TE",
@@ -1278,6 +1264,20 @@
         "player_name":"C.Kupp",
         "position":"WR",
         "team":"LA",
+        "trade_value":45.7
+    },
+    {
+        "player_id":"00-0034418",
+        "player_name":"C.Wilson",
+        "position":"WR",
+        "team":"NO",
+        "trade_value":45.7
+    },
+    {
+        "player_id":"00-0037664",
+        "player_name":"A.Pierce",
+        "position":"WR",
+        "team":"IND",
         "trade_value":45.7
     },
     {
@@ -1295,17 +1295,17 @@
         "trade_value":45.6
     },
     {
-        "player_id":"00-0036251",
-        "player_name":"Z.Moss",
-        "position":"RB",
-        "team":"CIN",
+        "player_id":"00-0039150",
+        "player_name":"B.Young",
+        "position":"QB",
+        "team":"CAR",
         "trade_value":45.5
     },
     {
-        "player_id":"00-0036212",
-        "player_name":"T.Tagovailoa",
+        "player_id":"00-0036442",
+        "player_name":"J.Burrow",
         "position":"QB",
-        "team":"MIA",
+        "team":"CIN",
         "trade_value":45.5
     },
     {
@@ -1323,18 +1323,32 @@
         "trade_value":45.5
     },
     {
-        "player_id":"00-0039150",
-        "player_name":"B.Young",
-        "position":"QB",
-        "team":"CAR",
+        "player_id":"00-0036251",
+        "player_name":"Z.Moss",
+        "position":"RB",
+        "team":"CIN",
         "trade_value":45.5
     },
     {
-        "player_id":"00-0036442",
-        "player_name":"J.Burrow",
+        "player_id":"00-0036212",
+        "player_name":"T.Tagovailoa",
         "position":"QB",
-        "team":"CIN",
+        "team":"MIA",
         "trade_value":45.5
+    },
+    {
+        "player_id":"00-0038046",
+        "player_name":"C.Kolar",
+        "position":"TE",
+        "team":"BAL",
+        "trade_value":45.4
+    },
+    {
+        "player_id":"00-0038797",
+        "player_name":"E.Wilson",
+        "position":"RB",
+        "team":"GB",
+        "trade_value":45.4
     },
     {
         "player_id":"00-0039794",
@@ -1344,10 +1358,17 @@
         "trade_value":45.4
     },
     {
-        "player_id":"00-0038797",
-        "player_name":"E.Wilson",
+        "player_id":"00-0039921",
+        "player_name":"T.Benson",
         "position":"RB",
-        "team":"GB",
+        "team":"ARI",
+        "trade_value":45.4
+    },
+    {
+        "player_id":"00-0031941",
+        "player_name":"J.Crowder",
+        "position":"WR",
+        "team":"WAS",
         "trade_value":45.4
     },
     {
@@ -1362,27 +1383,6 @@
         "player_name":"B.Powell",
         "position":"WR",
         "team":"MIN",
-        "trade_value":45.4
-    },
-    {
-        "player_id":"00-0038046",
-        "player_name":"C.Kolar",
-        "position":"TE",
-        "team":"BAL",
-        "trade_value":45.4
-    },
-    {
-        "player_id":"00-0031941",
-        "player_name":"J.Crowder",
-        "position":"WR",
-        "team":"WAS",
-        "trade_value":45.4
-    },
-    {
-        "player_id":"00-0039921",
-        "player_name":"T.Benson",
-        "position":"RB",
-        "team":"ARI",
         "trade_value":45.4
     },
     {
@@ -1407,20 +1407,6 @@
         "trade_value":45.1
     },
     {
-        "player_id":"00-0036309",
-        "player_name":"D.Mooney",
-        "position":"WR",
-        "team":"ATL",
-        "trade_value":45.0
-    },
-    {
-        "player_id":"00-0033536",
-        "player_name":"M.Williams",
-        "position":"WR",
-        "team":"NYJ",
-        "trade_value":45.0
-    },
-    {
         "player_id":"00-0032392",
         "player_name":"A.Hooper",
         "position":"TE",
@@ -1435,18 +1421,18 @@
         "trade_value":45.0
     },
     {
-        "player_id":"00-0036414",
-        "player_name":"C.Akers",
-        "position":"RB",
-        "team":"HOU",
-        "trade_value":44.9
+        "player_id":"00-0033536",
+        "player_name":"M.Williams",
+        "position":"WR",
+        "team":"NYJ",
+        "trade_value":45.0
     },
     {
-        "player_id":"00-0034798",
-        "player_name":"D.Smythe",
-        "position":"TE",
-        "team":"MIA",
-        "trade_value":44.9
+        "player_id":"00-0036309",
+        "player_name":"D.Mooney",
+        "position":"WR",
+        "team":"ATL",
+        "trade_value":45.0
     },
     {
         "player_id":"00-0031408",
@@ -1463,11 +1449,39 @@
         "trade_value":44.9
     },
     {
+        "player_id":"00-0036414",
+        "player_name":"C.Akers",
+        "position":"RB",
+        "team":"HOU",
+        "trade_value":44.9
+    },
+    {
+        "player_id":"00-0034798",
+        "player_name":"D.Smythe",
+        "position":"TE",
+        "team":"MIA",
+        "trade_value":44.9
+    },
+    {
         "player_id":"00-0034613",
         "player_name":"T.Hudson",
         "position":"TE",
         "team":"CIN",
         "trade_value":44.8
+    },
+    {
+        "player_id":"00-0037809",
+        "player_name":"C.Okonkwo",
+        "position":"TE",
+        "team":"TEN",
+        "trade_value":44.7
+    },
+    {
+        "player_id":"00-0033090",
+        "player_name":"H.Henry",
+        "position":"TE",
+        "team":"NE",
+        "trade_value":44.7
     },
     {
         "player_id":"00-0038951",
@@ -1484,20 +1498,6 @@
         "trade_value":44.7
     },
     {
-        "player_id":"00-0033090",
-        "player_name":"H.Henry",
-        "position":"TE",
-        "team":"NE",
-        "trade_value":44.7
-    },
-    {
-        "player_id":"00-0037809",
-        "player_name":"C.Okonkwo",
-        "position":"TE",
-        "team":"TEN",
-        "trade_value":44.7
-    },
-    {
         "player_id":"00-0039066",
         "player_name":"M.Mayer",
         "position":"TE",
@@ -1505,17 +1505,17 @@
         "trade_value":44.7
     },
     {
+        "player_id":"00-0039065",
+        "player_name":"S.LaPorta",
+        "position":"TE",
+        "team":"DET",
+        "trade_value":44.6
+    },
+    {
         "player_id":"00-0037837",
         "player_name":"C.Austin",
         "position":"WR",
         "team":"PIT",
-        "trade_value":44.6
-    },
-    {
-        "player_id":"00-0037509",
-        "player_name":"S.McCormick",
-        "position":"RB",
-        "team":"LV",
         "trade_value":44.6
     },
     {
@@ -1526,10 +1526,10 @@
         "trade_value":44.6
     },
     {
-        "player_id":"00-0039065",
-        "player_name":"S.LaPorta",
-        "position":"TE",
-        "team":"DET",
+        "player_id":"00-0037509",
+        "player_name":"S.McCormick",
+        "position":"RB",
+        "team":"LV",
         "trade_value":44.6
     },
     {
@@ -1540,20 +1540,6 @@
         "trade_value":44.5
     },
     {
-        "player_id":"00-0033110",
-        "player_name":"T.Higbee",
-        "position":"TE",
-        "team":"LA",
-        "trade_value":44.4
-    },
-    {
-        "player_id":"00-0036212",
-        "player_name":"T.Tagovailoa",
-        "position":"QB",
-        "team":"MIA",
-        "trade_value":44.4
-    },
-    {
         "player_id":"00-0035140",
         "player_name":"M.Hardman",
         "position":"WR",
@@ -1561,17 +1547,10 @@
         "trade_value":44.4
     },
     {
-        "player_id":"00-0039890",
-        "player_name":"A.Mitchell",
-        "position":"WR",
-        "team":"IND",
-        "trade_value":44.4
-    },
-    {
-        "player_id":"00-0037834",
-        "player_name":"B.Purdy",
-        "position":"QB",
-        "team":"SF",
+        "player_id":"00-0033110",
+        "player_name":"T.Higbee",
+        "position":"TE",
+        "team":"LA",
         "trade_value":44.4
     },
     {
@@ -1582,17 +1561,38 @@
         "trade_value":44.4
     },
     {
-        "player_id":"00-0038685",
-        "player_name":"C.Brooks",
-        "position":"RB",
-        "team":"GB",
-        "trade_value":44.2
+        "player_id":"00-0037834",
+        "player_name":"B.Purdy",
+        "position":"QB",
+        "team":"SF",
+        "trade_value":44.4
+    },
+    {
+        "player_id":"00-0036212",
+        "player_name":"T.Tagovailoa",
+        "position":"QB",
+        "team":"MIA",
+        "trade_value":44.4
+    },
+    {
+        "player_id":"00-0039890",
+        "player_name":"A.Mitchell",
+        "position":"WR",
+        "team":"IND",
+        "trade_value":44.4
     },
     {
         "player_id":"00-0037238",
         "player_name":"D.London",
         "position":"WR",
         "team":"ATL",
+        "trade_value":44.2
+    },
+    {
+        "player_id":"00-0038685",
+        "player_name":"C.Brooks",
+        "position":"RB",
+        "team":"GB",
         "trade_value":44.2
     },
     {
@@ -1610,13 +1610,6 @@
         "trade_value":44.1
     },
     {
-        "player_id":"00-0035993",
-        "player_name":"T.Huntley",
-        "position":"QB",
-        "team":"MIA",
-        "trade_value":44.1
-    },
-    {
         "player_id":"00-0039165",
         "player_name":"Z.Charbonnet",
         "position":"RB",
@@ -1624,17 +1617,24 @@
         "trade_value":44.1
     },
     {
-        "player_id":"00-0038589",
-        "player_name":"J.Whyle",
-        "position":"TE",
-        "team":"TEN",
-        "trade_value":44.0
+        "player_id":"00-0035993",
+        "player_name":"T.Huntley",
+        "position":"QB",
+        "team":"MIA",
+        "trade_value":44.1
     },
     {
         "player_id":"00-0036876",
         "player_name":"K.Granson",
         "position":"TE",
         "team":"IND",
+        "trade_value":44.0
+    },
+    {
+        "player_id":"00-0038589",
+        "player_name":"J.Whyle",
+        "position":"TE",
+        "team":"TEN",
         "trade_value":44.0
     },
     {
@@ -1652,10 +1652,10 @@
         "trade_value":44.0
     },
     {
-        "player_id":"00-0033106",
-        "player_name":"J.Goff",
-        "position":"QB",
-        "team":"DET",
+        "player_id":"00-0034975",
+        "player_name":"J.Hill",
+        "position":"RB",
+        "team":"BAL",
         "trade_value":43.8
     },
     {
@@ -1673,10 +1673,10 @@
         "trade_value":43.8
     },
     {
-        "player_id":"00-0034975",
-        "player_name":"J.Hill",
-        "position":"RB",
-        "team":"BAL",
+        "player_id":"00-0033106",
+        "player_name":"J.Goff",
+        "position":"QB",
+        "team":"DET",
         "trade_value":43.8
     },
     {
@@ -1694,13 +1694,6 @@
         "trade_value":43.6
     },
     {
-        "player_id":"00-0035208",
-        "player_name":"O.Zaccheaus",
-        "position":"WR",
-        "team":"WAS",
-        "trade_value":43.6
-    },
-    {
         "player_id":"00-0033897",
         "player_name":"J.Mixon",
         "position":"RB",
@@ -1708,17 +1701,24 @@
         "trade_value":43.6
     },
     {
-        "player_id":"00-0031235",
-        "player_name":"O.Beckham",
+        "player_id":"00-0035208",
+        "player_name":"O.Zaccheaus",
         "position":"WR",
-        "team":"MIA",
-        "trade_value":43.5
+        "team":"WAS",
+        "trade_value":43.6
     },
     {
         "player_id":"00-0038134",
         "player_name":"K.Walker",
         "position":"RB",
         "team":"SEA",
+        "trade_value":43.5
+    },
+    {
+        "player_id":"00-0031235",
+        "player_name":"O.Beckham",
+        "position":"WR",
+        "team":"MIA",
         "trade_value":43.5
     },
     {
@@ -1729,13 +1729,6 @@
         "trade_value":43.5
     },
     {
-        "player_id":"00-0036387",
-        "player_name":"J.Reagor",
-        "position":"WR",
-        "team":"LAC",
-        "trade_value":43.4
-    },
-    {
         "player_id":"00-0038394",
         "player_name":"W.Mallory",
         "position":"TE",
@@ -1743,9 +1736,16 @@
         "trade_value":43.4
     },
     {
-        "player_id":"00-0036422",
-        "player_name":"A.Trautman",
-        "position":"TE",
+        "player_id":"00-0036387",
+        "player_name":"J.Reagor",
+        "position":"WR",
+        "team":"LAC",
+        "trade_value":43.4
+    },
+    {
+        "player_id":"00-0039868",
+        "player_name":"T.Franklin",
+        "position":"WR",
         "team":"DEN",
         "trade_value":43.4
     },
@@ -1757,9 +1757,9 @@
         "trade_value":43.4
     },
     {
-        "player_id":"00-0039868",
-        "player_name":"T.Franklin",
-        "position":"WR",
+        "player_id":"00-0036422",
+        "player_name":"A.Trautman",
+        "position":"TE",
         "team":"DEN",
         "trade_value":43.4
     },
@@ -1771,17 +1771,17 @@
         "trade_value":43.3
     },
     {
-        "player_id":"00-0036275",
-        "player_name":"D.Swift",
-        "position":"RB",
-        "team":"CHI",
-        "trade_value":43.1
-    },
-    {
         "player_id":"00-0038783",
         "player_name":"N.Adkins",
         "position":"TE",
         "team":"DEN",
+        "trade_value":43.1
+    },
+    {
+        "player_id":"00-0036275",
+        "player_name":"D.Swift",
+        "position":"RB",
+        "team":"CHI",
         "trade_value":43.1
     },
     {
@@ -1792,10 +1792,10 @@
         "trade_value":43.0
     },
     {
-        "player_id":"00-0023459",
-        "player_name":"A.Rodgers",
-        "position":"QB",
-        "team":"NYJ",
+        "player_id":"00-0039875",
+        "player_name":"R.Davis",
+        "position":"RB",
+        "team":"BUF",
         "trade_value":43.0
     },
     {
@@ -1806,10 +1806,10 @@
         "trade_value":43.0
     },
     {
-        "player_id":"00-0039875",
-        "player_name":"R.Davis",
-        "position":"RB",
-        "team":"BUF",
+        "player_id":"00-0023459",
+        "player_name":"A.Rodgers",
+        "position":"QB",
+        "team":"NYJ",
         "trade_value":43.0
     },
     {
@@ -1820,10 +1820,10 @@
         "trade_value":42.9
     },
     {
-        "player_id":"00-0039338",
-        "player_name":"B.Bowers",
-        "position":"TE",
-        "team":"LV",
+        "player_id":"00-0039424",
+        "player_name":"D.Vele",
+        "position":"WR",
+        "team":"DEN",
         "trade_value":42.9
     },
     {
@@ -1834,6 +1834,13 @@
         "trade_value":42.9
     },
     {
+        "player_id":"00-0039338",
+        "player_name":"B.Bowers",
+        "position":"TE",
+        "team":"LV",
+        "trade_value":42.9
+    },
+    {
         "player_id":"00-0035719",
         "player_name":"D.Samuel",
         "position":"WR",
@@ -1841,24 +1848,17 @@
         "trade_value":42.9
     },
     {
-        "player_id":"00-0039424",
-        "player_name":"D.Vele",
-        "position":"WR",
-        "team":"DEN",
-        "trade_value":42.9
+        "player_id":"00-0033106",
+        "player_name":"J.Goff",
+        "position":"QB",
+        "team":"DET",
+        "trade_value":42.8
     },
     {
         "player_id":"00-0035406",
         "player_name":"L.Humphrey",
         "position":"WR",
         "team":"DEN",
-        "trade_value":42.8
-    },
-    {
-        "player_id":"00-0033106",
-        "player_name":"J.Goff",
-        "position":"QB",
-        "team":"DET",
         "trade_value":42.8
     },
     {
@@ -1883,17 +1883,17 @@
         "trade_value":42.6
     },
     {
-        "player_id":"00-0036646",
-        "player_name":"S.Fehoko",
-        "position":"WR",
-        "team":"LAC",
-        "trade_value":42.6
-    },
-    {
         "player_id":"00-0031585",
         "player_name":"M.Pruitt",
         "position":"TE",
         "team":"PIT",
+        "trade_value":42.6
+    },
+    {
+        "player_id":"00-0036646",
+        "player_name":"S.Fehoko",
+        "position":"WR",
+        "team":"LAC",
         "trade_value":42.6
     },
     {
@@ -1918,10 +1918,17 @@
         "trade_value":42.5
     },
     {
-        "player_id":"00-0039391",
-        "player_name":"K.Vidal",
-        "position":"RB",
+        "player_id":"00-0034159",
+        "player_name":"W.Dissly",
+        "position":"TE",
         "team":"LAC",
+        "trade_value":42.4
+    },
+    {
+        "player_id":"00-0037741",
+        "player_name":"J.Dotson",
+        "position":"WR",
+        "team":"PHI",
         "trade_value":42.4
     },
     {
@@ -1939,17 +1946,10 @@
         "trade_value":42.4
     },
     {
-        "player_id":"00-0034159",
-        "player_name":"W.Dissly",
-        "position":"TE",
+        "player_id":"00-0039391",
+        "player_name":"K.Vidal",
+        "position":"RB",
         "team":"LAC",
-        "trade_value":42.4
-    },
-    {
-        "player_id":"00-0037741",
-        "player_name":"J.Dotson",
-        "position":"WR",
-        "team":"PHI",
         "trade_value":42.4
     },
     {
@@ -1974,10 +1974,10 @@
         "trade_value":42.3
     },
     {
-        "player_id":"00-0039851",
-        "player_name":"D.Maye",
-        "position":"QB",
-        "team":"NE",
+        "player_id":"00-0039847",
+        "player_name":"T.Johnson",
+        "position":"TE",
+        "team":"NYG",
         "trade_value":42.2
     },
     {
@@ -1988,10 +1988,10 @@
         "trade_value":42.2
     },
     {
-        "player_id":"00-0035537",
-        "player_name":"T.Johnson",
-        "position":"RB",
-        "team":"BUF",
+        "player_id":"00-0039851",
+        "player_name":"D.Maye",
+        "position":"QB",
+        "team":"NE",
         "trade_value":42.2
     },
     {
@@ -2002,24 +2002,24 @@
         "trade_value":42.2
     },
     {
-        "player_id":"00-0039847",
+        "player_id":"00-0035537",
         "player_name":"T.Johnson",
-        "position":"TE",
-        "team":"NYG",
+        "position":"RB",
+        "team":"BUF",
         "trade_value":42.2
+    },
+    {
+        "player_id":"00-0023459",
+        "player_name":"A.Rodgers",
+        "position":"QB",
+        "team":"NYJ",
+        "trade_value":42.1
     },
     {
         "player_id":"00-0039880",
         "player_name":"M.Washington",
         "position":"WR",
         "team":"MIA",
-        "trade_value":42.1
-    },
-    {
-        "player_id":"00-0033009",
-        "player_name":"T.Boyd",
-        "position":"WR",
-        "team":"TEN",
         "trade_value":42.1
     },
     {
@@ -2030,10 +2030,10 @@
         "trade_value":42.1
     },
     {
-        "player_id":"00-0023459",
-        "player_name":"A.Rodgers",
-        "position":"QB",
-        "team":"NYJ",
+        "player_id":"00-0033009",
+        "player_name":"T.Boyd",
+        "position":"WR",
+        "team":"TEN",
         "trade_value":42.1
     },
     {
@@ -2058,27 +2058,6 @@
         "trade_value":42.0
     },
     {
-        "player_id":"00-0035535",
-        "player_name":"D.Slayton",
-        "position":"WR",
-        "team":"NYG",
-        "trade_value":41.8
-    },
-    {
-        "player_id":"00-0033873",
-        "player_name":"P.Mahomes",
-        "position":"QB",
-        "team":"KC",
-        "trade_value":41.8
-    },
-    {
-        "player_id":"00-0036906",
-        "player_name":"K.Herbert",
-        "position":"RB",
-        "team":"CHI",
-        "trade_value":41.8
-    },
-    {
         "player_id":"00-0039152",
         "player_name":"W.Levis",
         "position":"QB",
@@ -2086,8 +2065,15 @@
         "trade_value":41.8
     },
     {
-        "player_id":"00-0039021",
-        "player_name":"R.Johnson",
+        "player_id":"00-0035535",
+        "player_name":"D.Slayton",
+        "position":"WR",
+        "team":"NYG",
+        "trade_value":41.8
+    },
+    {
+        "player_id":"00-0036906",
+        "player_name":"K.Herbert",
         "position":"RB",
         "team":"CHI",
         "trade_value":41.8
@@ -2100,10 +2086,24 @@
         "trade_value":41.8
     },
     {
-        "player_id":"00-0037740",
-        "player_name":"G.Wilson",
+        "player_id":"00-0039021",
+        "player_name":"R.Johnson",
+        "position":"RB",
+        "team":"CHI",
+        "trade_value":41.8
+    },
+    {
+        "player_id":"00-0033873",
+        "player_name":"P.Mahomes",
+        "position":"QB",
+        "team":"KC",
+        "trade_value":41.8
+    },
+    {
+        "player_id":"00-0034960",
+        "player_name":"J.Meyers",
         "position":"WR",
-        "team":"NYJ",
+        "team":"LV",
         "trade_value":41.7
     },
     {
@@ -2114,17 +2114,10 @@
         "trade_value":41.7
     },
     {
-        "player_id":"00-0039373",
-        "player_name":"A.Estime",
-        "position":"RB",
-        "team":"DEN",
-        "trade_value":41.7
-    },
-    {
-        "player_id":"00-0034960",
-        "player_name":"J.Meyers",
+        "player_id":"00-0039386",
+        "player_name":"B.Means",
         "position":"WR",
-        "team":"LV",
+        "team":"NO",
         "trade_value":41.7
     },
     {
@@ -2142,18 +2135,18 @@
         "trade_value":41.7
     },
     {
-        "player_id":"00-0039386",
-        "player_name":"B.Means",
-        "position":"WR",
-        "team":"NO",
+        "player_id":"00-0039373",
+        "player_name":"A.Estime",
+        "position":"RB",
+        "team":"DEN",
         "trade_value":41.7
     },
     {
-        "player_id":"00-0038621",
-        "player_name":"D.Douglas",
+        "player_id":"00-0037740",
+        "player_name":"G.Wilson",
         "position":"WR",
-        "team":"NE",
-        "trade_value":41.6
+        "team":"NYJ",
+        "trade_value":41.7
     },
     {
         "player_id":"00-0038104",
@@ -2170,11 +2163,25 @@
         "trade_value":41.6
     },
     {
+        "player_id":"00-0038621",
+        "player_name":"D.Douglas",
+        "position":"WR",
+        "team":"NE",
+        "trade_value":41.6
+    },
+    {
         "player_id":"00-0039746",
         "player_name":"W.Shipley",
         "position":"RB",
         "team":"PHI",
         "trade_value":41.6
+    },
+    {
+        "player_id":"00-0037838",
+        "player_name":"I.Likely",
+        "position":"TE",
+        "team":"BAL",
+        "trade_value":41.4
     },
     {
         "player_id":"00-0036971",
@@ -2188,13 +2195,6 @@
         "player_name":"J.Herbert",
         "position":"QB",
         "team":"LAC",
-        "trade_value":41.4
-    },
-    {
-        "player_id":"00-0037838",
-        "player_name":"I.Likely",
-        "position":"TE",
-        "team":"BAL",
         "trade_value":41.4
     },
     {
@@ -2219,17 +2219,17 @@
         "trade_value":41.3
     },
     {
-        "player_id":"00-0033857",
-        "player_name":"J.Smith-Schuster",
-        "position":"WR",
-        "team":"KC",
-        "trade_value":41.2
-    },
-    {
         "player_id":"00-0036328",
         "player_name":"A.Gibson",
         "position":"RB",
         "team":"NE",
+        "trade_value":41.2
+    },
+    {
+        "player_id":"00-0033857",
+        "player_name":"J.Smith-Schuster",
+        "position":"WR",
+        "team":"KC",
         "trade_value":41.2
     },
     {
@@ -2261,17 +2261,17 @@
         "trade_value":41.0
     },
     {
-        "player_id":"00-0038977",
-        "player_name":"T.Dell",
-        "position":"WR",
-        "team":"HOU",
-        "trade_value":40.9
-    },
-    {
         "player_id":"00-0029263",
         "player_name":"R.Wilson",
         "position":"QB",
         "team":"PIT",
+        "trade_value":40.9
+    },
+    {
+        "player_id":"00-0033873",
+        "player_name":"P.Mahomes",
+        "position":"QB",
+        "team":"KC",
         "trade_value":40.9
     },
     {
@@ -2282,17 +2282,17 @@
         "trade_value":40.9
     },
     {
+        "player_id":"00-0038977",
+        "player_name":"T.Dell",
+        "position":"WR",
+        "team":"HOU",
+        "trade_value":40.9
+    },
+    {
         "player_id":"00-0037248",
         "player_name":"J.Cook",
         "position":"RB",
         "team":"BUF",
-        "trade_value":40.9
-    },
-    {
-        "player_id":"00-0033873",
-        "player_name":"P.Mahomes",
-        "position":"QB",
-        "team":"KC",
         "trade_value":40.9
     },
     {
@@ -2310,13 +2310,6 @@
         "trade_value":40.7
     },
     {
-        "player_id":"00-0039074",
-        "player_name":"D.Allen",
-        "position":"TE",
-        "team":"LA",
-        "trade_value":40.7
-    },
-    {
         "player_id":"00-0037816",
         "player_name":"R.Doubs",
         "position":"WR",
@@ -2324,31 +2317,17 @@
         "trade_value":40.7
     },
     {
-        "player_id":"00-0034869",
-        "player_name":"S.Darnold",
-        "position":"QB",
-        "team":"MIN",
-        "trade_value":40.6
-    },
-    {
-        "player_id":"00-0036355",
-        "player_name":"J.Herbert",
-        "position":"QB",
-        "team":"LAC",
-        "trade_value":40.6
+        "player_id":"00-0039074",
+        "player_name":"D.Allen",
+        "position":"TE",
+        "team":"LA",
+        "trade_value":40.7
     },
     {
         "player_id":"00-0035021",
         "player_name":"A.Dulin",
         "position":"WR",
         "team":"IND",
-        "trade_value":40.6
-    },
-    {
-        "player_id":"00-0038979",
-        "player_name":"C.Tillman",
-        "position":"WR",
-        "team":"CLE",
         "trade_value":40.6
     },
     {
@@ -2359,24 +2338,45 @@
         "trade_value":40.6
     },
     {
-        "player_id":"00-0039164",
-        "player_name":"A.Richardson",
+        "player_id":"00-0036355",
+        "player_name":"J.Herbert",
         "position":"QB",
-        "team":"IND",
-        "trade_value":40.5
+        "team":"LAC",
+        "trade_value":40.6
     },
     {
-        "player_id":"00-0039164",
-        "player_name":"A.Richardson",
+        "player_id":"00-0038979",
+        "player_name":"C.Tillman",
+        "position":"WR",
+        "team":"CLE",
+        "trade_value":40.6
+    },
+    {
+        "player_id":"00-0034869",
+        "player_name":"S.Darnold",
         "position":"QB",
-        "team":"IND",
-        "trade_value":40.5
+        "team":"MIN",
+        "trade_value":40.6
     },
     {
         "player_id":"00-0035243",
         "player_name":"M.Sanders",
         "position":"RB",
         "team":"CAR",
+        "trade_value":40.5
+    },
+    {
+        "player_id":"00-0039164",
+        "player_name":"A.Richardson",
+        "position":"QB",
+        "team":"IND",
+        "trade_value":40.5
+    },
+    {
+        "player_id":"00-0039164",
+        "player_name":"A.Richardson",
+        "position":"QB",
+        "team":"IND",
         "trade_value":40.5
     },
     {
@@ -2387,17 +2387,10 @@
         "trade_value":40.4
     },
     {
-        "player_id":"00-0035250",
-        "player_name":"D.Singletary",
+        "player_id":"00-0033045",
+        "player_name":"E.Elliott",
         "position":"RB",
-        "team":"NYG",
-        "trade_value":40.4
-    },
-    {
-        "player_id":"00-0034796",
-        "player_name":"L.Jackson",
-        "position":"QB",
-        "team":"BAL",
+        "team":"DAL",
         "trade_value":40.4
     },
     {
@@ -2408,18 +2401,18 @@
         "trade_value":40.4
     },
     {
-        "player_id":"00-0033045",
-        "player_name":"E.Elliott",
-        "position":"RB",
-        "team":"DAL",
+        "player_id":"00-0034796",
+        "player_name":"L.Jackson",
+        "position":"QB",
+        "team":"BAL",
         "trade_value":40.4
     },
     {
-        "player_id":"00-0026158",
-        "player_name":"J.Flacco",
-        "position":"QB",
-        "team":"IND",
-        "trade_value":40.3
+        "player_id":"00-0035250",
+        "player_name":"D.Singletary",
+        "position":"RB",
+        "team":"NYG",
+        "trade_value":40.4
     },
     {
         "player_id":"00-0036900",
@@ -2429,11 +2422,11 @@
         "trade_value":40.3
     },
     {
-        "player_id":"00-0035639",
-        "player_name":"P.Campbell",
-        "position":"WR",
-        "team":"PHI",
-        "trade_value":40.2
+        "player_id":"00-0026158",
+        "player_name":"J.Flacco",
+        "position":"QB",
+        "team":"IND",
+        "trade_value":40.3
     },
     {
         "player_id":"00-0038563",
@@ -2443,10 +2436,10 @@
         "trade_value":40.2
     },
     {
-        "player_id":"00-0030565",
-        "player_name":"G.Smith",
-        "position":"QB",
-        "team":"SEA",
+        "player_id":"00-0035639",
+        "player_name":"P.Campbell",
+        "position":"WR",
+        "team":"PHI",
         "trade_value":40.2
     },
     {
@@ -2457,11 +2450,11 @@
         "trade_value":40.2
     },
     {
-        "player_id":"00-0039163",
-        "player_name":"C.Stroud",
+        "player_id":"00-0030565",
+        "player_name":"G.Smith",
         "position":"QB",
-        "team":"HOU",
-        "trade_value":40.1
+        "team":"SEA",
+        "trade_value":40.2
     },
     {
         "player_id":"00-0029263",
@@ -2471,17 +2464,24 @@
         "trade_value":40.1
     },
     {
-        "player_id":"00-0033293",
-        "player_name":"A.Jones",
-        "position":"RB",
-        "team":"MIN",
-        "trade_value":40.1
-    },
-    {
         "player_id":"00-0035806",
         "player_name":"J.Hasty",
         "position":"RB",
         "team":"NE",
+        "trade_value":40.1
+    },
+    {
+        "player_id":"00-0039163",
+        "player_name":"C.Stroud",
+        "position":"QB",
+        "team":"HOU",
+        "trade_value":40.1
+    },
+    {
+        "player_id":"00-0033293",
+        "player_name":"A.Jones",
+        "position":"RB",
+        "team":"MIN",
         "trade_value":40.1
     },
     {
@@ -2499,6 +2499,13 @@
         "trade_value":39.9
     },
     {
+        "player_id":"00-0037228",
+        "player_name":"J.Warren",
+        "position":"RB",
+        "team":"PIT",
+        "trade_value":39.8
+    },
+    {
         "player_id":"00-0037258",
         "player_name":"D.Pierce",
         "position":"RB",
@@ -2513,27 +2520,6 @@
         "trade_value":39.8
     },
     {
-        "player_id":"00-0037228",
-        "player_name":"J.Warren",
-        "position":"RB",
-        "team":"PIT",
-        "trade_value":39.8
-    },
-    {
-        "player_id":"00-0039918",
-        "player_name":"C.Williams",
-        "position":"QB",
-        "team":"CHI",
-        "trade_value":39.7
-    },
-    {
-        "player_id":"00-0038705",
-        "player_name":"E.Demercado",
-        "position":"RB",
-        "team":"ARI",
-        "trade_value":39.7
-    },
-    {
         "player_id":"00-0032764",
         "player_name":"D.Henry",
         "position":"RB",
@@ -2541,10 +2527,10 @@
         "trade_value":39.7
     },
     {
-        "player_id":"00-0039032",
-        "player_name":"T.Spears",
-        "position":"RB",
-        "team":"TEN",
+        "player_id":"00-0039918",
+        "player_name":"C.Williams",
+        "position":"QB",
+        "team":"CHI",
         "trade_value":39.7
     },
     {
@@ -2555,11 +2541,18 @@
         "trade_value":39.7
     },
     {
-        "player_id":"00-0034869",
-        "player_name":"S.Darnold",
-        "position":"QB",
-        "team":"MIN",
-        "trade_value":39.6
+        "player_id":"00-0039032",
+        "player_name":"T.Spears",
+        "position":"RB",
+        "team":"TEN",
+        "trade_value":39.7
+    },
+    {
+        "player_id":"00-0038705",
+        "player_name":"E.Demercado",
+        "position":"RB",
+        "team":"ARI",
+        "trade_value":39.7
     },
     {
         "player_id":"00-0034827",
@@ -2573,6 +2566,13 @@
         "player_name":"K.Murray",
         "position":"QB",
         "team":"ARI",
+        "trade_value":39.6
+    },
+    {
+        "player_id":"00-0034869",
+        "player_name":"S.Darnold",
+        "position":"QB",
+        "team":"MIN",
         "trade_value":39.6
     },
     {
@@ -2597,20 +2597,6 @@
         "trade_value":39.4
     },
     {
-        "player_id":"00-0036158",
-        "player_name":"J.Dobbins",
-        "position":"RB",
-        "team":"LAC",
-        "trade_value":39.4
-    },
-    {
-        "player_id":"00-0033537",
-        "player_name":"D.Watson",
-        "position":"QB",
-        "team":"CLE",
-        "trade_value":39.4
-    },
-    {
         "player_id":"00-0030565",
         "player_name":"G.Smith",
         "position":"QB",
@@ -2618,9 +2604,23 @@
         "trade_value":39.4
     },
     {
-        "player_id":"00-0038573",
-        "player_name":"D.Davis",
+        "player_id":"00-0036322",
+        "player_name":"J.Jefferson",
         "position":"WR",
+        "team":"MIN",
+        "trade_value":39.4
+    },
+    {
+        "player_id":"00-0039491",
+        "player_name":"J.Coker",
+        "position":"WR",
+        "team":"CAR",
+        "trade_value":39.4
+    },
+    {
+        "player_id":"00-0036158",
+        "player_name":"J.Dobbins",
+        "position":"RB",
         "team":"LAC",
         "trade_value":39.4
     },
@@ -2639,17 +2639,17 @@
         "trade_value":39.4
     },
     {
-        "player_id":"00-0039491",
-        "player_name":"J.Coker",
+        "player_id":"00-0038573",
+        "player_name":"D.Davis",
         "position":"WR",
-        "team":"CAR",
+        "team":"LAC",
         "trade_value":39.4
     },
     {
-        "player_id":"00-0036322",
-        "player_name":"J.Jefferson",
-        "position":"WR",
-        "team":"MIN",
+        "player_id":"00-0033537",
+        "player_name":"D.Watson",
+        "position":"QB",
+        "team":"CLE",
         "trade_value":39.4
     },
     {
@@ -2660,10 +2660,10 @@
         "trade_value":39.2
     },
     {
-        "player_id":"00-0035228",
-        "player_name":"K.Murray",
-        "position":"QB",
-        "team":"ARI",
+        "player_id":"00-0034348",
+        "player_name":"C.Sutton",
+        "position":"WR",
+        "team":"DEN",
         "trade_value":39.1
     },
     {
@@ -2674,18 +2674,11 @@
         "trade_value":39.1
     },
     {
-        "player_id":"00-0034348",
-        "player_name":"C.Sutton",
-        "position":"WR",
-        "team":"DEN",
+        "player_id":"00-0035228",
+        "player_name":"K.Murray",
+        "position":"QB",
+        "team":"ARI",
         "trade_value":39.1
-    },
-    {
-        "player_id":"00-0039363",
-        "player_name":"I.Guerendo",
-        "position":"RB",
-        "team":"SF",
-        "trade_value":39.0
     },
     {
         "player_id":"00-0036980",
@@ -2695,10 +2688,10 @@
         "trade_value":39.0
     },
     {
-        "player_id":"00-0036875",
-        "player_name":"R.Stevenson",
+        "player_id":"00-0039363",
+        "player_name":"I.Guerendo",
         "position":"RB",
-        "team":"NE",
+        "team":"SF",
         "trade_value":39.0
     },
     {
@@ -2706,6 +2699,13 @@
         "player_name":"D.Carr",
         "position":"QB",
         "team":"NO",
+        "trade_value":39.0
+    },
+    {
+        "player_id":"00-0036875",
+        "player_name":"R.Stevenson",
+        "position":"RB",
+        "team":"NE",
         "trade_value":39.0
     },
     {
@@ -2730,13 +2730,6 @@
         "trade_value":38.8
     },
     {
-        "player_id":"00-0036919",
-        "player_name":"K.Gainwell",
-        "position":"RB",
-        "team":"PHI",
-        "trade_value":38.7
-    },
-    {
         "player_id":"00-0033537",
         "player_name":"D.Watson",
         "position":"QB",
@@ -2744,9 +2737,9 @@
         "trade_value":38.7
     },
     {
-        "player_id":"00-0036912",
-        "player_name":"D.Smith",
-        "position":"WR",
+        "player_id":"00-0036919",
+        "player_name":"K.Gainwell",
+        "position":"RB",
         "team":"PHI",
         "trade_value":38.7
     },
@@ -2758,11 +2751,11 @@
         "trade_value":38.7
     },
     {
-        "player_id":"00-0039361",
-        "player_name":"B.Irving",
-        "position":"RB",
-        "team":"TB",
-        "trade_value":38.6
+        "player_id":"00-0036912",
+        "player_name":"D.Smith",
+        "position":"WR",
+        "team":"PHI",
+        "trade_value":38.7
     },
     {
         "player_id":"00-0033282",
@@ -2779,11 +2772,11 @@
         "trade_value":38.6
     },
     {
-        "player_id":"00-0036972",
-        "player_name":"M.Jones",
-        "position":"QB",
-        "team":"JAX",
-        "trade_value":38.3
+        "player_id":"00-0039361",
+        "player_name":"B.Irving",
+        "position":"RB",
+        "team":"TB",
+        "trade_value":38.6
     },
     {
         "player_id":"00-0039146",
@@ -2800,17 +2793,24 @@
         "trade_value":38.3
     },
     {
-        "player_id":"00-0033040",
-        "player_name":"T.Hill",
-        "position":"WR",
-        "team":"MIA",
-        "trade_value":38.2
+        "player_id":"00-0036972",
+        "player_name":"M.Jones",
+        "position":"QB",
+        "team":"JAX",
+        "trade_value":38.3
     },
     {
         "player_id":"00-0039849",
         "player_name":"M.Harrison",
         "position":"WR",
         "team":"ARI",
+        "trade_value":38.2
+    },
+    {
+        "player_id":"00-0033040",
+        "player_name":"T.Hill",
+        "position":"WR",
+        "team":"MIA",
         "trade_value":38.2
     },
     {
@@ -2863,10 +2863,10 @@
         "trade_value":37.9
     },
     {
-        "player_id":"00-0034364",
-        "player_name":"J.Akins",
-        "position":"TE",
-        "team":"CLE",
+        "player_id":"00-0039732",
+        "player_name":"B.Nix",
+        "position":"QB",
+        "team":"DEN",
         "trade_value":37.8
     },
     {
@@ -2877,10 +2877,10 @@
         "trade_value":37.8
     },
     {
-        "player_id":"00-0039732",
-        "player_name":"B.Nix",
-        "position":"QB",
-        "team":"DEN",
+        "player_id":"00-0034364",
+        "player_name":"J.Akins",
+        "position":"TE",
+        "team":"CLE",
         "trade_value":37.8
     },
     {
@@ -2889,13 +2889,6 @@
         "position":"QB",
         "team":"JAX",
         "trade_value":37.7
-    },
-    {
-        "player_id":"00-0032268",
-        "player_name":"M.Mariota",
-        "position":"QB",
-        "team":"WAS",
-        "trade_value":37.6
     },
     {
         "player_id":"00-0034857",
@@ -2909,6 +2902,13 @@
         "player_name":"D.Metcalf",
         "position":"WR",
         "team":"SEA",
+        "trade_value":37.6
+    },
+    {
+        "player_id":"00-0032268",
+        "player_name":"M.Mariota",
+        "position":"QB",
+        "team":"WAS",
         "trade_value":37.6
     },
     {
@@ -2933,13 +2933,6 @@
         "trade_value":37.5
     },
     {
-        "player_id":"00-0039855",
-        "player_name":"J.McMillan",
-        "position":"WR",
-        "team":"TB",
-        "trade_value":37.4
-    },
-    {
         "player_id":"00-0036963",
         "player_name":"A.St. Brown",
         "position":"WR",
@@ -2947,10 +2940,24 @@
         "trade_value":37.4
     },
     {
+        "player_id":"00-0039855",
+        "player_name":"J.McMillan",
+        "position":"WR",
+        "team":"TB",
+        "trade_value":37.4
+    },
+    {
         "player_id":"00-0039916",
         "player_name":"R.Pearsall",
         "position":"WR",
         "team":"SF",
+        "trade_value":37.3
+    },
+    {
+        "player_id":"00-0031381",
+        "player_name":"D.Adams",
+        "position":"WR",
+        "team":"LV",
         "trade_value":37.3
     },
     {
@@ -2964,13 +2971,6 @@
         "player_id":"00-0038579",
         "player_name":"A.O'Connell",
         "position":"QB",
-        "team":"LV",
-        "trade_value":37.3
-    },
-    {
-        "player_id":"00-0031381",
-        "player_name":"D.Adams",
-        "position":"WR",
         "team":"LV",
         "trade_value":37.3
     },
@@ -2989,10 +2989,10 @@
         "trade_value":37.2
     },
     {
-        "player_id":"00-0036196",
-        "player_name":"G.Davis",
-        "position":"WR",
-        "team":"JAX",
+        "player_id":"00-0036223",
+        "player_name":"J.Taylor",
+        "position":"RB",
+        "team":"IND",
         "trade_value":37.1
     },
     {
@@ -3003,17 +3003,17 @@
         "trade_value":37.1
     },
     {
-        "player_id":"00-0036223",
-        "player_name":"J.Taylor",
-        "position":"RB",
-        "team":"IND",
+        "player_id":"00-0036196",
+        "player_name":"G.Davis",
+        "position":"WR",
+        "team":"JAX",
         "trade_value":37.1
     },
     {
-        "player_id":"00-0033077",
-        "player_name":"D.Prescott",
-        "position":"QB",
-        "team":"DAL",
+        "player_id":"00-0032211",
+        "player_name":"T.Lockett",
+        "position":"WR",
+        "team":"SEA",
         "trade_value":37.0
     },
     {
@@ -3024,10 +3024,10 @@
         "trade_value":37.0
     },
     {
-        "player_id":"00-0032211",
-        "player_name":"T.Lockett",
-        "position":"WR",
-        "team":"SEA",
+        "player_id":"00-0033077",
+        "player_name":"D.Prescott",
+        "position":"QB",
+        "team":"DAL",
         "trade_value":37.0
     },
     {
@@ -3045,17 +3045,17 @@
         "trade_value":36.7
     },
     {
-        "player_id":"00-0039075",
-        "player_name":"P.Nacua",
-        "position":"WR",
-        "team":"LA",
-        "trade_value":36.7
-    },
-    {
         "player_id":"00-0038579",
         "player_name":"A.O'Connell",
         "position":"QB",
         "team":"LV",
+        "trade_value":36.7
+    },
+    {
+        "player_id":"00-0039075",
+        "player_name":"P.Nacua",
+        "position":"WR",
+        "team":"LA",
         "trade_value":36.7
     },
     {
@@ -3122,13 +3122,6 @@
         "trade_value":35.9
     },
     {
-        "player_id":"00-0036554",
-        "player_name":"N.Collins",
-        "position":"WR",
-        "team":"HOU",
-        "trade_value":35.9
-    },
-    {
         "player_id":"00-0035704",
         "player_name":"D.Lock",
         "position":"QB",
@@ -3136,11 +3129,11 @@
         "trade_value":35.9
     },
     {
-        "player_id":"00-0034791",
-        "player_name":"N.Chubb",
-        "position":"RB",
-        "team":"CLE",
-        "trade_value":35.8
+        "player_id":"00-0036554",
+        "player_name":"N.Collins",
+        "position":"WR",
+        "team":"HOU",
+        "trade_value":35.9
     },
     {
         "player_id":"00-0037263",
@@ -3150,18 +3143,18 @@
         "trade_value":35.8
     },
     {
+        "player_id":"00-0034791",
+        "player_name":"N.Chubb",
+        "position":"RB",
+        "team":"CLE",
+        "trade_value":35.8
+    },
+    {
         "player_id":"00-0038544",
         "player_name":"Q.Johnston",
         "position":"WR",
         "team":"LAC",
         "trade_value":35.5
-    },
-    {
-        "player_id":"00-0036264",
-        "player_name":"J.Love",
-        "position":"QB",
-        "team":"GB",
-        "trade_value":35.4
     },
     {
         "player_id":"00-0031800",
@@ -3178,11 +3171,11 @@
         "trade_value":35.4
     },
     {
-        "player_id":"00-0036358",
-        "player_name":"C.Lamb",
-        "position":"WR",
-        "team":"DAL",
-        "trade_value":35.3
+        "player_id":"00-0036264",
+        "player_name":"J.Love",
+        "position":"QB",
+        "team":"GB",
+        "trade_value":35.4
     },
     {
         "player_id":"00-0039337",
@@ -3190,6 +3183,20 @@
         "position":"WR",
         "team":"NYG",
         "trade_value":35.3
+    },
+    {
+        "player_id":"00-0036358",
+        "player_name":"C.Lamb",
+        "position":"WR",
+        "team":"DAL",
+        "trade_value":35.3
+    },
+    {
+        "player_id":"00-0033885",
+        "player_name":"D.Njoku",
+        "position":"TE",
+        "team":"CLE",
+        "trade_value":34.9
     },
     {
         "player_id":"00-0037247",
@@ -3203,13 +3210,6 @@
         "player_name":"H.Hurst",
         "position":"TE",
         "team":"LAC",
-        "trade_value":34.9
-    },
-    {
-        "player_id":"00-0033885",
-        "player_name":"D.Njoku",
-        "position":"TE",
-        "team":"CLE",
         "trade_value":34.9
     },
     {
@@ -3241,13 +3241,6 @@
         "trade_value":33.7
     },
     {
-        "player_id":"00-0031503",
-        "player_name":"J.Winston",
-        "position":"QB",
-        "team":"CLE",
-        "trade_value":33.4
-    },
-    {
         "player_id":"00-0035710",
         "player_name":"D.Jones",
         "position":"QB",
@@ -3259,6 +3252,13 @@
         "player_name":"K.Boutte",
         "position":"WR",
         "team":"NE",
+        "trade_value":33.4
+    },
+    {
+        "player_id":"00-0031503",
+        "player_name":"J.Winston",
+        "position":"QB",
+        "team":"CLE",
         "trade_value":33.4
     },
     {
@@ -3290,17 +3290,17 @@
         "trade_value":33.1
     },
     {
-        "player_id":"00-0033553",
-        "player_name":"J.Conner",
-        "position":"RB",
-        "team":"ARI",
-        "trade_value":32.9
-    },
-    {
         "player_id":"00-0031503",
         "player_name":"J.Winston",
         "position":"QB",
         "team":"CLE",
+        "trade_value":32.9
+    },
+    {
+        "player_id":"00-0033553",
+        "player_name":"J.Conner",
+        "position":"RB",
+        "team":"ARI",
         "trade_value":32.9
     },
     {
@@ -3325,17 +3325,17 @@
         "trade_value":32.3
     },
     {
-        "player_id":"00-0033895",
-        "player_name":"G.Everett",
-        "position":"TE",
-        "team":"CHI",
-        "trade_value":32.1
-    },
-    {
         "player_id":"00-0030506",
         "player_name":"T.Kelce",
         "position":"TE",
         "team":"KC",
+        "trade_value":32.1
+    },
+    {
+        "player_id":"00-0033895",
+        "player_name":"G.Everett",
+        "position":"TE",
+        "team":"CHI",
         "trade_value":32.1
     },
     {
@@ -3353,17 +3353,17 @@
         "trade_value":31.3
     },
     {
-        "player_id":"00-0030279",
-        "player_name":"K.Allen",
-        "position":"WR",
-        "team":"CHI",
-        "trade_value":30.8
-    },
-    {
         "player_id":"00-0039893",
         "player_name":"B.Thomas",
         "position":"WR",
         "team":"JAX",
+        "trade_value":30.8
+    },
+    {
+        "player_id":"00-0030279",
+        "player_name":"K.Allen",
+        "position":"WR",
+        "team":"CHI",
         "trade_value":30.8
     },
     {
@@ -3374,17 +3374,17 @@
         "trade_value":30.4
     },
     {
-        "player_id":"00-0038976",
-        "player_name":"M.Mims",
-        "position":"WR",
-        "team":"DEN",
-        "trade_value":29.9
-    },
-    {
         "player_id":"00-0038120",
         "player_name":"B.Hall",
         "position":"RB",
         "team":"NYJ",
+        "trade_value":29.9
+    },
+    {
+        "player_id":"00-0038976",
+        "player_name":"M.Mims",
+        "position":"WR",
+        "team":"DEN",
         "trade_value":29.9
     },
     {
