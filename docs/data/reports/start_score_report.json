@@ -125,10 +125,10 @@
         "player_name":"K.Cousins",
         "position":"QB",
         "team":"ATL",
-        "start_score":6.88,
+        "start_score":6.93,
         "talent_score":5.08,
         "matchup_score":9.35,
-        "oline_score":6.77,
+        "oline_score":7.1,
         "efficiency_score":6.85
     },
     {
@@ -136,10 +136,10 @@
         "player_name":"K.Cousins",
         "position":"QB",
         "team":"ATL",
-        "start_score":6.18,
+        "start_score":6.23,
         "talent_score":5.08,
         "matchup_score":9.35,
-        "oline_score":6.77,
+        "oline_score":7.1,
         "efficiency_score":2.19
     },
     {
@@ -180,10 +180,10 @@
         "player_name":"K.Allen",
         "position":"WR",
         "team":"CHI",
-        "start_score":6.49,
+        "start_score":6.44,
         "talent_score":5.18,
         "matchup_score":9.35,
-        "oline_score":7.1,
+        "oline_score":6.77,
         "efficiency_score":3.63
     },
     {
@@ -444,10 +444,10 @@
         "player_name":"D.Carter",
         "position":"WR",
         "team":"CHI",
-        "start_score":4.77,
+        "start_score":4.72,
         "talent_score":1.37,
         "matchup_score":9.35,
-        "oline_score":7.1,
+        "oline_score":6.77,
         "efficiency_score":2.32
     },
     {
@@ -1115,10 +1115,10 @@
         "player_name":"G.Everett",
         "position":"TE",
         "team":"CHI",
-        "start_score":3.62,
+        "start_score":3.57,
         "talent_score":0.82,
         "matchup_score":5.81,
-        "oline_score":7.1,
+        "oline_score":6.77,
         "efficiency_score":3.21
     },
     {
@@ -1357,10 +1357,10 @@
         "player_name":"R.McCloud",
         "position":"WR",
         "team":"ATL",
-        "start_score":5.37,
+        "start_score":5.42,
         "talent_score":3.58,
         "matchup_score":9.03,
-        "oline_score":6.77,
+        "oline_score":7.1,
         "efficiency_score":1.43
     },
     {
@@ -1522,10 +1522,10 @@
         "player_name":"D.Moore",
         "position":"WR",
         "team":"CHI",
-        "start_score":6.82,
+        "start_score":6.78,
         "talent_score":5.91,
         "matchup_score":9.35,
-        "oline_score":7.1,
+        "oline_score":6.77,
         "efficiency_score":3.94
     },
     {
@@ -1577,10 +1577,10 @@
         "player_name":"K.Hodge",
         "position":"WR",
         "team":"ATL",
-        "start_score":4.89,
+        "start_score":4.94,
         "talent_score":1.83,
         "matchup_score":9.03,
-        "oline_score":6.77,
+        "oline_score":7.1,
         "efficiency_score":2.91
     },
     {
@@ -1940,10 +1940,10 @@
         "player_name":"T.Homer",
         "position":"RB",
         "team":"CHI",
-        "start_score":2.88,
+        "start_score":2.83,
         "talent_score":0.71,
         "matchup_score":4.52,
-        "oline_score":7.1,
+        "oline_score":6.77,
         "efficiency_score":1.16
     },
     {
@@ -2358,10 +2358,10 @@
         "player_name":"D.Swift",
         "position":"RB",
         "team":"CHI",
-        "start_score":4.85,
+        "start_score":4.8,
         "talent_score":5.54,
         "matchup_score":4.52,
-        "oline_score":7.1,
+        "oline_score":6.77,
         "efficiency_score":1.41
     },
     {
@@ -2369,10 +2369,10 @@
         "player_name":"C.Kmet",
         "position":"TE",
         "team":"CHI",
-        "start_score":5.69,
+        "start_score":5.64,
         "talent_score":5.36,
         "matchup_score":5.81,
-        "oline_score":7.1,
+        "oline_score":6.77,
         "efficiency_score":4.95
     },
     {
@@ -2380,10 +2380,10 @@
         "player_name":"D.Mooney",
         "position":"WR",
         "team":"ATL",
-        "start_score":6.2,
+        "start_score":6.25,
         "talent_score":5.09,
         "matchup_score":9.03,
-        "oline_score":6.77,
+        "oline_score":7.1,
         "efficiency_score":2.96
     },
     {
@@ -2578,10 +2578,10 @@
         "player_name":"C.Woerner",
         "position":"TE",
         "team":"ATL",
-        "start_score":5.04,
+        "start_score":5.09,
         "talent_score":0.92,
         "matchup_score":9.68,
-        "oline_score":6.77,
+        "oline_score":7.1,
         "efficiency_score":5.0
     },
     {
@@ -2875,10 +2875,10 @@
         "player_name":"K.Herbert",
         "position":"RB",
         "team":"CHI",
-        "start_score":3.32,
+        "start_score":3.27,
         "talent_score":1.74,
         "matchup_score":4.52,
-        "oline_score":7.1,
+        "oline_score":6.77,
         "efficiency_score":1.37
     },
     {
@@ -2952,10 +2952,10 @@
         "player_name":"K.Pitts",
         "position":"TE",
         "team":"ATL",
-        "start_score":6.41,
+        "start_score":6.46,
         "talent_score":4.9,
         "matchup_score":9.68,
-        "oline_score":6.77,
+        "oline_score":7.1,
         "efficiency_score":3.56
     },
     {
@@ -3183,10 +3183,10 @@
         "player_name":"D.London",
         "position":"WR",
         "team":"ATL",
-        "start_score":6.99,
+        "start_score":7.04,
         "talent_score":6.97,
         "matchup_score":9.03,
-        "oline_score":6.77,
+        "oline_score":7.1,
         "efficiency_score":3.16
     },
     {
@@ -3271,10 +3271,10 @@
         "player_name":"T.Allgeier",
         "position":"RB",
         "team":"ATL",
-        "start_score":2.45,
+        "start_score":2.5,
         "talent_score":2.71,
         "matchup_score":0.65,
-        "oline_score":6.77,
+        "oline_score":7.1,
         "efficiency_score":1.06
     },
     {
@@ -3876,10 +3876,10 @@
         "player_name":"T.Bagent",
         "position":"QB",
         "team":"CHI",
-        "start_score":3.1,
+        "start_score":3.05,
         "talent_score":-0.02,
         "matchup_score":5.16,
-        "oline_score":7.1,
+        "oline_score":6.77,
         "efficiency_score":3.31
     },
     {
@@ -3887,10 +3887,10 @@
         "player_name":"T.Bagent",
         "position":"QB",
         "team":"CHI",
-        "start_score":3.13,
+        "start_score":3.08,
         "talent_score":-0.02,
         "matchup_score":5.16,
-        "oline_score":7.1,
+        "oline_score":6.77,
         "efficiency_score":3.52
     },
     {
@@ -3920,10 +3920,10 @@
         "player_name":"B.Robinson",
         "position":"RB",
         "team":"ATL",
-        "start_score":5.03,
+        "start_score":5.08,
         "talent_score":8.85,
         "matchup_score":0.65,
-        "oline_score":6.77,
+        "oline_score":7.1,
         "efficiency_score":1.84
     },
     {
@@ -4481,10 +4481,10 @@
         "player_name":"R.Johnson",
         "position":"RB",
         "team":"CHI",
-        "start_score":3.89,
+        "start_score":3.84,
         "talent_score":2.86,
         "matchup_score":4.52,
-        "oline_score":7.1,
+        "oline_score":6.77,
         "efficiency_score":2.19
     },
     {
@@ -5361,10 +5361,10 @@
         "player_name":"M.Penix",
         "position":"QB",
         "team":"ATL",
-        "start_score":5.98,
+        "start_score":6.03,
         "talent_score":3.48,
         "matchup_score":9.35,
-        "oline_score":6.77,
+        "oline_score":7.1,
         "efficiency_score":5.09
     },
     {
@@ -5372,10 +5372,10 @@
         "player_name":"C.Williams",
         "position":"QB",
         "team":"CHI",
-        "start_score":6.1,
+        "start_score":6.05,
         "talent_score":6.0,
         "matchup_score":5.16,
-        "oline_score":7.1,
+        "oline_score":6.77,
         "efficiency_score":7.27
     },
     {
@@ -5383,10 +5383,10 @@
         "player_name":"C.Williams",
         "position":"QB",
         "team":"CHI",
-        "start_score":5.01,
+        "start_score":4.96,
         "talent_score":6.0,
         "matchup_score":5.16,
-        "oline_score":7.1,
+        "oline_score":6.77,
         "efficiency_score":0.0
     },
     {
@@ -5394,10 +5394,10 @@
         "player_name":"R.Odunze",
         "position":"WR",
         "team":"CHI",
-        "start_score":5.73,
+        "start_score":5.68,
         "talent_score":3.64,
         "matchup_score":9.35,
-        "oline_score":7.1,
+        "oline_score":6.77,
         "efficiency_score":2.68
     },
     {
