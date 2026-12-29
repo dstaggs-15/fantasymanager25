@@ -26,10 +26,10 @@
         "player_name":"J.Flacco",
         "position":"QB",
         "team":"IND",
-        "start_score":6.84,
+        "start_score":6.89,
         "talent_score":6.03,
         "matchup_score":8.39,
-        "oline_score":6.45,
+        "oline_score":6.77,
         "efficiency_score":6.31
     },
     {
@@ -37,10 +37,10 @@
         "player_name":"J.Flacco",
         "position":"QB",
         "team":"IND",
-        "start_score":5.9,
+        "start_score":5.94,
         "talent_score":6.03,
         "matchup_score":8.39,
-        "oline_score":6.45,
+        "oline_score":6.77,
         "efficiency_score":0.0
     },
     {
@@ -48,10 +48,10 @@
         "player_name":"J.Johnson",
         "position":"QB",
         "team":"BAL",
-        "start_score":1.94,
+        "start_score":1.99,
         "talent_score":0.08,
         "matchup_score":2.26,
-        "oline_score":3.23,
+        "oline_score":3.55,
         "efficiency_score":5.0
     },
     {
@@ -125,10 +125,10 @@
         "player_name":"K.Cousins",
         "position":"QB",
         "team":"ATL",
-        "start_score":6.88,
+        "start_score":6.83,
         "talent_score":5.08,
         "matchup_score":9.35,
-        "oline_score":6.77,
+        "oline_score":6.45,
         "efficiency_score":6.85
     },
     {
@@ -136,10 +136,10 @@
         "player_name":"K.Cousins",
         "position":"QB",
         "team":"ATL",
-        "start_score":6.18,
+        "start_score":6.13,
         "talent_score":5.08,
         "matchup_score":9.35,
-        "oline_score":6.77,
+        "oline_score":6.45,
         "efficiency_score":2.19
     },
     {
@@ -334,10 +334,10 @@
         "player_name":"C.Manhertz",
         "position":"TE",
         "team":"NYG",
-        "start_score":3.3,
+        "start_score":3.15,
         "talent_score":1.9,
         "matchup_score":4.19,
-        "oline_score":3.55,
+        "oline_score":2.58,
         "efficiency_score":5.0
     },
     {
@@ -378,10 +378,10 @@
         "player_name":"N.Agholor",
         "position":"WR",
         "team":"BAL",
-        "start_score":2.28,
+        "start_score":2.33,
         "talent_score":1.48,
         "matchup_score":1.29,
-        "oline_score":3.23,
+        "oline_score":3.55,
         "efficiency_score":5.46
     },
     {
@@ -554,10 +554,10 @@
         "player_name":"A.Hooper",
         "position":"TE",
         "team":"NE",
-        "start_score":3.84,
+        "start_score":3.93,
         "talent_score":4.13,
         "matchup_score":4.84,
-        "oline_score":2.58,
+        "oline_score":3.23,
         "efficiency_score":2.3
     },
     {
@@ -587,10 +587,10 @@
         "player_name":"D.Henry",
         "position":"RB",
         "team":"BAL",
-        "start_score":6.32,
+        "start_score":6.37,
         "talent_score":8.94,
         "matchup_score":6.45,
-        "oline_score":3.23,
+        "oline_score":3.55,
         "efficiency_score":2.18
     },
     {
@@ -675,10 +675,10 @@
         "player_name":"H.Henry",
         "position":"TE",
         "team":"NE",
-        "start_score":4.66,
+        "start_score":4.75,
         "talent_score":5.76,
         "matchup_score":4.84,
-        "oline_score":2.58,
+        "oline_score":3.23,
         "efficiency_score":3.42
     },
     {
@@ -719,10 +719,10 @@
         "player_name":"J.Brissett",
         "position":"QB",
         "team":"NE",
-        "start_score":4.74,
+        "start_score":4.83,
         "talent_score":2.55,
         "matchup_score":7.74,
-        "oline_score":2.58,
+        "oline_score":3.23,
         "efficiency_score":6.72
     },
     {
@@ -730,10 +730,10 @@
         "player_name":"J.Brissett",
         "position":"QB",
         "team":"NE",
-        "start_score":3.96,
+        "start_score":4.05,
         "talent_score":2.55,
         "matchup_score":7.74,
-        "oline_score":2.58,
+        "oline_score":3.23,
         "efficiency_score":1.52
     },
     {
@@ -741,10 +741,10 @@
         "player_name":"M.Alie-Cox",
         "position":"TE",
         "team":"IND",
-        "start_score":5.1,
+        "start_score":5.15,
         "talent_score":1.72,
         "matchup_score":7.42,
-        "oline_score":6.45,
+        "oline_score":6.77,
         "efficiency_score":8.11
     },
     {
@@ -807,10 +807,10 @@
         "player_name":"K.Bourne",
         "position":"WR",
         "team":"NE",
-        "start_score":2.7,
+        "start_score":2.79,
         "talent_score":2.29,
         "matchup_score":3.23,
-        "oline_score":2.58,
+        "oline_score":3.23,
         "efficiency_score":2.83
     },
     {
@@ -851,10 +851,10 @@
         "player_name":"P.Ricard",
         "position":"FB",
         "team":"BAL",
-        "start_score":4.21,
+        "start_score":4.26,
         "talent_score":5.26,
         "matchup_score":2.9,
-        "oline_score":3.23,
+        "oline_score":3.55,
         "efficiency_score":5.0
     },
     {
@@ -1357,10 +1357,10 @@
         "player_name":"R.McCloud",
         "position":"WR",
         "team":"ATL",
-        "start_score":5.37,
+        "start_score":5.32,
         "talent_score":3.58,
         "matchup_score":9.03,
-        "oline_score":6.77,
+        "oline_score":6.45,
         "efficiency_score":1.43
     },
     {
@@ -1423,10 +1423,10 @@
         "player_name":"M.Andrews",
         "position":"TE",
         "team":"BAL",
-        "start_score":4.26,
+        "start_score":4.31,
         "talent_score":6.85,
         "matchup_score":0.65,
-        "oline_score":3.23,
+        "oline_score":3.55,
         "efficiency_score":5.61
     },
     {
@@ -1489,10 +1489,10 @@
         "player_name":"L.Jackson",
         "position":"QB",
         "team":"BAL",
-        "start_score":6.54,
+        "start_score":6.59,
         "talent_score":10.0,
         "matchup_score":2.26,
-        "oline_score":3.23,
+        "oline_score":3.55,
         "efficiency_score":9.18
     },
     {
@@ -1500,10 +1500,10 @@
         "player_name":"L.Jackson",
         "position":"QB",
         "team":"BAL",
-        "start_score":5.41,
+        "start_score":5.45,
         "talent_score":10.0,
         "matchup_score":2.26,
-        "oline_score":3.23,
+        "oline_score":3.55,
         "efficiency_score":1.62
     },
     {
@@ -1577,10 +1577,10 @@
         "player_name":"K.Hodge",
         "position":"WR",
         "team":"ATL",
-        "start_score":4.89,
+        "start_score":4.84,
         "talent_score":1.83,
         "matchup_score":9.03,
-        "oline_score":6.77,
+        "oline_score":6.45,
         "efficiency_score":2.91
     },
     {
@@ -1687,10 +1687,10 @@
         "player_name":"J.Hill",
         "position":"RB",
         "team":"BAL",
-        "start_score":4.18,
+        "start_score":4.23,
         "talent_score":3.84,
         "matchup_score":6.45,
-        "oline_score":3.23,
+        "oline_score":3.55,
         "efficiency_score":1.51
     },
     {
@@ -1709,10 +1709,10 @@
         "player_name":"A.Dulin",
         "position":"WR",
         "team":"IND",
-        "start_score":2.26,
+        "start_score":2.3,
         "talent_score":0.9,
         "matchup_score":0.97,
-        "oline_score":6.45,
+        "oline_score":6.77,
         "efficiency_score":4.25
     },
     {
@@ -1819,10 +1819,10 @@
         "player_name":"D.Singletary",
         "position":"RB",
         "team":"NYG",
-        "start_score":4.51,
+        "start_score":4.36,
         "talent_score":2.97,
         "matchup_score":8.71,
-        "oline_score":3.55,
+        "oline_score":2.58,
         "efficiency_score":1.18
     },
     {
@@ -1907,10 +1907,10 @@
         "player_name":"D.Slayton",
         "position":"WR",
         "team":"NYG",
-        "start_score":5.12,
+        "start_score":4.97,
         "talent_score":2.9,
         "matchup_score":10.0,
-        "oline_score":3.55,
+        "oline_score":2.58,
         "efficiency_score":2.85
     },
     {
@@ -2072,10 +2072,10 @@
         "player_name":"D.Lock",
         "position":"QB",
         "team":"NYG",
-        "start_score":4.83,
+        "start_score":4.69,
         "talent_score":4.63,
         "matchup_score":5.48,
-        "oline_score":3.55,
+        "oline_score":2.58,
         "efficiency_score":5.35
     },
     {
@@ -2083,10 +2083,10 @@
         "player_name":"D.Lock",
         "position":"QB",
         "team":"NYG",
-        "start_score":4.69,
+        "start_score":4.55,
         "talent_score":4.63,
         "matchup_score":5.48,
-        "oline_score":3.55,
+        "oline_score":2.58,
         "efficiency_score":4.43
     },
     {
@@ -2094,10 +2094,10 @@
         "player_name":"D.Jones",
         "position":"QB",
         "team":"NYG",
-        "start_score":5.25,
+        "start_score":5.11,
         "talent_score":5.5,
         "matchup_score":5.48,
-        "oline_score":3.55,
+        "oline_score":2.58,
         "efficiency_score":5.84
     },
     {
@@ -2105,10 +2105,10 @@
         "player_name":"D.Jones",
         "position":"QB",
         "team":"NYG",
-        "start_score":4.68,
+        "start_score":4.54,
         "talent_score":5.5,
         "matchup_score":5.48,
-        "oline_score":3.55,
+        "oline_score":2.58,
         "efficiency_score":2.04
     },
     {
@@ -2127,10 +2127,10 @@
         "player_name":"J.Hasty",
         "position":"RB",
         "team":"NE",
-        "start_score":3.29,
+        "start_score":3.39,
         "talent_score":1.42,
         "matchup_score":6.77,
-        "oline_score":2.58,
+        "oline_score":3.23,
         "efficiency_score":2.02
     },
     {
@@ -2248,10 +2248,10 @@
         "player_name":"J.Taylor",
         "position":"RB",
         "team":"IND",
-        "start_score":5.4,
+        "start_score":5.45,
         "talent_score":7.8,
         "matchup_score":3.55,
-        "oline_score":6.45,
+        "oline_score":6.77,
         "efficiency_score":1.68
     },
     {
@@ -2292,10 +2292,10 @@
         "player_name":"M.Pittman",
         "position":"WR",
         "team":"IND",
-        "start_score":3.33,
+        "start_score":3.37,
         "talent_score":4.42,
         "matchup_score":0.97,
-        "oline_score":6.45,
+        "oline_score":6.77,
         "efficiency_score":2.0
     },
     {
@@ -2380,10 +2380,10 @@
         "player_name":"D.Mooney",
         "position":"WR",
         "team":"ATL",
-        "start_score":6.2,
+        "start_score":6.16,
         "talent_score":5.09,
         "matchup_score":9.03,
-        "oline_score":6.77,
+        "oline_score":6.45,
         "efficiency_score":2.96
     },
     {
@@ -2402,10 +2402,10 @@
         "player_name":"A.Gibson",
         "position":"RB",
         "team":"NE",
-        "start_score":3.65,
+        "start_score":3.74,
         "talent_score":2.69,
         "matchup_score":6.77,
-        "oline_score":2.58,
+        "oline_score":3.23,
         "efficiency_score":1.02
     },
     {
@@ -2424,10 +2424,10 @@
         "player_name":"K.Osborn",
         "position":"WR",
         "team":"NE",
-        "start_score":2.52,
+        "start_score":2.62,
         "talent_score":1.32,
         "matchup_score":3.23,
-        "oline_score":2.58,
+        "oline_score":3.23,
         "efficiency_score":4.25
     },
     {
@@ -2578,10 +2578,10 @@
         "player_name":"C.Woerner",
         "position":"TE",
         "team":"ATL",
-        "start_score":5.04,
+        "start_score":4.99,
         "talent_score":0.92,
         "matchup_score":9.68,
-        "oline_score":6.77,
+        "oline_score":6.45,
         "efficiency_score":5.0
     },
     {
@@ -2633,10 +2633,10 @@
         "player_name":"R.Bateman",
         "position":"WR",
         "team":"BAL",
-        "start_score":3.8,
+        "start_score":3.85,
         "talent_score":4.72,
         "matchup_score":1.29,
-        "oline_score":3.23,
+        "oline_score":3.55,
         "efficiency_score":6.93
     },
     {
@@ -2710,10 +2710,10 @@
         "player_name":"T.Wallace",
         "position":"WR",
         "team":"BAL",
-        "start_score":2.35,
+        "start_score":2.4,
         "talent_score":1.82,
         "matchup_score":1.29,
-        "oline_score":3.23,
+        "oline_score":3.55,
         "efficiency_score":5.0
     },
     {
@@ -2787,10 +2787,10 @@
         "player_name":"R.Stevenson",
         "position":"RB",
         "team":"NE",
-        "start_score":4.71,
+        "start_score":4.81,
         "talent_score":5.25,
         "matchup_score":6.77,
-        "oline_score":2.58,
+        "oline_score":3.23,
         "efficiency_score":1.29
     },
     {
@@ -2798,10 +2798,10 @@
         "player_name":"K.Granson",
         "position":"TE",
         "team":"IND",
-        "start_score":3.88,
+        "start_score":3.92,
         "talent_score":1.46,
         "matchup_score":7.42,
-        "oline_score":6.45,
+        "oline_score":6.77,
         "efficiency_score":0.66
     },
     {
@@ -2952,10 +2952,10 @@
         "player_name":"K.Pitts",
         "position":"TE",
         "team":"ATL",
-        "start_score":6.41,
+        "start_score":6.37,
         "talent_score":4.9,
         "matchup_score":9.68,
-        "oline_score":6.77,
+        "oline_score":6.45,
         "efficiency_score":3.56
     },
     {
@@ -3029,10 +3029,10 @@
         "player_name":"T.Sermon",
         "position":"RB",
         "team":"IND",
-        "start_score":2.85,
+        "start_score":2.9,
         "talent_score":1.7,
         "matchup_score":3.55,
-        "oline_score":6.45,
+        "oline_score":6.77,
         "efficiency_score":0.91
     },
     {
@@ -3139,10 +3139,10 @@
         "player_name":"T.Goodson",
         "position":"RB",
         "team":"IND",
-        "start_score":3.15,
+        "start_score":3.2,
         "talent_score":2.18,
         "matchup_score":3.55,
-        "oline_score":6.45,
+        "oline_score":6.77,
         "efficiency_score":1.65
     },
     {
@@ -3183,10 +3183,10 @@
         "player_name":"D.London",
         "position":"WR",
         "team":"ATL",
-        "start_score":6.99,
+        "start_score":6.94,
         "talent_score":6.97,
         "matchup_score":9.03,
-        "oline_score":6.77,
+        "oline_score":6.45,
         "efficiency_score":3.16
     },
     {
@@ -3271,10 +3271,10 @@
         "player_name":"T.Allgeier",
         "position":"RB",
         "team":"ATL",
-        "start_score":2.45,
+        "start_score":2.41,
         "talent_score":2.71,
         "matchup_score":0.65,
-        "oline_score":6.77,
+        "oline_score":6.45,
         "efficiency_score":1.06
     },
     {
@@ -3315,10 +3315,10 @@
         "player_name":"A.Ogletree",
         "position":"TE",
         "team":"IND",
-        "start_score":4.54,
+        "start_score":4.59,
         "talent_score":1.49,
         "matchup_score":7.42,
-        "oline_score":6.45,
+        "oline_score":6.77,
         "efficiency_score":5.0
     },
     {
@@ -3480,10 +3480,10 @@
         "player_name":"A.Pierce",
         "position":"WR",
         "team":"IND",
-        "start_score":3.73,
+        "start_score":3.78,
         "talent_score":4.26,
         "matchup_score":0.97,
-        "oline_score":6.45,
+        "oline_score":6.77,
         "efficiency_score":5.1
     },
     {
@@ -3634,10 +3634,10 @@
         "player_name":"I.Likely",
         "position":"TE",
         "team":"BAL",
-        "start_score":3.96,
+        "start_score":4.01,
         "talent_score":5.64,
         "matchup_score":0.65,
-        "oline_score":3.23,
+        "oline_score":3.55,
         "efficiency_score":6.86
     },
     {
@@ -3678,10 +3678,10 @@
         "player_name":"C.Kolar",
         "position":"TE",
         "team":"BAL",
-        "start_score":2.4,
+        "start_score":2.45,
         "talent_score":2.56,
         "matchup_score":0.65,
-        "oline_score":3.23,
+        "oline_score":3.55,
         "efficiency_score":4.64
     },
     {
@@ -3722,10 +3722,10 @@
         "player_name":"T.Thornton",
         "position":"WR",
         "team":"NE",
-        "start_score":2.23,
+        "start_score":2.33,
         "talent_score":0.92,
         "matchup_score":3.23,
-        "oline_score":2.58,
+        "oline_score":3.23,
         "efficiency_score":3.4
     },
     {
@@ -3733,10 +3733,10 @@
         "player_name":"D.Bellinger",
         "position":"TE",
         "team":"NYG",
-        "start_score":3.17,
+        "start_score":3.02,
         "talent_score":2.4,
         "matchup_score":4.19,
-        "oline_score":3.55,
+        "oline_score":2.58,
         "efficiency_score":2.79
     },
     {
@@ -3744,10 +3744,10 @@
         "player_name":"W.Robinson",
         "position":"WR",
         "team":"NYG",
-        "start_score":5.59,
+        "start_score":5.44,
         "talent_score":4.53,
         "matchup_score":10.0,
-        "oline_score":3.55,
+        "oline_score":2.58,
         "efficiency_score":1.61
     },
     {
@@ -3854,10 +3854,10 @@
         "player_name":"W.Mallory",
         "position":"TE",
         "team":"IND",
-        "start_score":3.45,
+        "start_score":3.49,
         "talent_score":0.63,
         "matchup_score":7.42,
-        "oline_score":6.45,
+        "oline_score":6.77,
         "efficiency_score":0.0
     },
     {
@@ -3865,10 +3865,10 @@
         "player_name":"E.Gray",
         "position":"RB",
         "team":"NYG",
-        "start_score":3.52,
+        "start_score":3.38,
         "talent_score":0.94,
         "matchup_score":8.71,
-        "oline_score":3.55,
+        "oline_score":2.58,
         "efficiency_score":0.0
     },
     {
@@ -3920,10 +3920,10 @@
         "player_name":"B.Robinson",
         "position":"RB",
         "team":"ATL",
-        "start_score":5.03,
+        "start_score":4.98,
         "talent_score":8.85,
         "matchup_score":0.65,
-        "oline_score":6.77,
+        "oline_score":6.45,
         "efficiency_score":1.84
     },
     {
@@ -4118,10 +4118,10 @@
         "player_name":"K.Boutte",
         "position":"WR",
         "team":"NE",
-        "start_score":3.21,
+        "start_score":3.31,
         "talent_score":3.37,
         "matchup_score":3.23,
-        "oline_score":2.58,
+        "oline_score":3.23,
         "efficiency_score":3.4
     },
     {
@@ -4173,10 +4173,10 @@
         "player_name":"D.Douglas",
         "position":"WR",
         "team":"NE",
-        "start_score":3.09,
+        "start_score":3.19,
         "talent_score":3.89,
         "matchup_score":3.23,
-        "oline_score":2.58,
+        "oline_score":3.23,
         "efficiency_score":1.21
     },
     {
@@ -4382,10 +4382,10 @@
         "player_name":"J.Hyatt",
         "position":"WR",
         "team":"NYG",
-        "start_score":3.77,
+        "start_score":3.63,
         "talent_score":0.6,
         "matchup_score":10.0,
-        "oline_score":3.55,
+        "oline_score":2.58,
         "efficiency_score":0.0
     },
     {
@@ -4459,10 +4459,10 @@
         "player_name":"J.Downs",
         "position":"WR",
         "team":"IND",
-        "start_score":3.83,
+        "start_score":3.88,
         "talent_score":5.49,
         "matchup_score":0.97,
-        "oline_score":6.45,
+        "oline_score":6.77,
         "efficiency_score":2.53
     },
     {
@@ -4558,10 +4558,10 @@
         "player_name":"Z.Flowers",
         "position":"WR",
         "team":"BAL",
-        "start_score":3.42,
+        "start_score":3.47,
         "talent_score":5.2,
         "matchup_score":1.29,
-        "oline_score":3.23,
+        "oline_score":3.55,
         "efficiency_score":3.13
     },
     {
@@ -4712,10 +4712,10 @@
         "player_name":"A.Richardson",
         "position":"QB",
         "team":"IND",
-        "start_score":6.56,
+        "start_score":6.61,
         "talent_score":6.0,
         "matchup_score":8.39,
-        "oline_score":6.45,
+        "oline_score":6.77,
         "efficiency_score":4.52
     },
     {
@@ -4723,10 +4723,10 @@
         "player_name":"A.Richardson",
         "position":"QB",
         "team":"IND",
-        "start_score":6.57,
+        "start_score":6.61,
         "talent_score":6.0,
         "matchup_score":8.39,
-        "oline_score":6.45,
+        "oline_score":6.77,
         "efficiency_score":4.55
     },
     {
@@ -4767,10 +4767,10 @@
         "player_name":"M.Nabers",
         "position":"WR",
         "team":"NYG",
-        "start_score":7.06,
+        "start_score":6.91,
         "talent_score":7.64,
         "matchup_score":10.0,
-        "oline_score":3.55,
+        "oline_score":2.58,
         "efficiency_score":3.13
     },
     {
@@ -4899,10 +4899,10 @@
         "player_name":"T.Tracy",
         "position":"RB",
         "team":"NYG",
-        "start_score":5.28,
+        "start_score":5.14,
         "talent_score":4.85,
         "matchup_score":8.71,
-        "oline_score":3.55,
+        "oline_score":2.58,
         "efficiency_score":1.33
     },
     {
@@ -5097,10 +5097,10 @@
         "player_name":"R.Ali",
         "position":"RB",
         "team":"BAL",
-        "start_score":3.31,
+        "start_score":3.36,
         "talent_score":0.35,
         "matchup_score":6.45,
-        "oline_score":3.23,
+        "oline_score":3.55,
         "efficiency_score":5.0
     },
     {
@@ -5141,10 +5141,10 @@
         "player_name":"T.Johnson",
         "position":"TE",
         "team":"NYG",
-        "start_score":3.78,
+        "start_score":3.64,
         "talent_score":4.32,
         "matchup_score":4.19,
-        "oline_score":3.55,
+        "oline_score":2.58,
         "efficiency_score":1.76
     },
     {
@@ -5163,10 +5163,10 @@
         "player_name":"D.Maye",
         "position":"QB",
         "team":"NE",
-        "start_score":5.89,
+        "start_score":5.99,
         "talent_score":5.62,
         "matchup_score":7.74,
-        "oline_score":2.58,
+        "oline_score":3.23,
         "efficiency_score":6.21
     },
     {
@@ -5174,10 +5174,10 @@
         "player_name":"D.Maye",
         "position":"QB",
         "team":"NE",
-        "start_score":5.24,
+        "start_score":5.34,
         "talent_score":5.62,
         "matchup_score":7.74,
-        "oline_score":2.58,
+        "oline_score":3.23,
         "efficiency_score":1.89
     },
     {
@@ -5185,10 +5185,10 @@
         "player_name":"J.Baker",
         "position":"WR",
         "team":"NE",
-        "start_score":2.2,
+        "start_score":2.3,
         "talent_score":0.23,
         "matchup_score":3.23,
-        "oline_score":2.58,
+        "oline_score":3.23,
         "efficiency_score":5.0
     },
     {
@@ -5251,10 +5251,10 @@
         "player_name":"A.Mitchell",
         "position":"WR",
         "team":"IND",
-        "start_score":1.81,
+        "start_score":1.86,
         "talent_score":1.38,
         "matchup_score":0.97,
-        "oline_score":6.45,
+        "oline_score":6.77,
         "efficiency_score":0.0
     },
     {
@@ -5295,10 +5295,10 @@
         "player_name":"J.Polk",
         "position":"WR",
         "team":"NE",
-        "start_score":2.53,
+        "start_score":2.63,
         "talent_score":1.06,
         "matchup_score":3.23,
-        "oline_score":2.58,
+        "oline_score":3.23,
         "efficiency_score":5.0
     },
     {
@@ -5361,10 +5361,10 @@
         "player_name":"M.Penix",
         "position":"QB",
         "team":"ATL",
-        "start_score":5.98,
+        "start_score":5.93,
         "talent_score":3.48,
         "matchup_score":9.35,
-        "oline_score":6.77,
+        "oline_score":6.45,
         "efficiency_score":5.09
     },
     {
